@@ -1,0 +1,36 @@
+AGENT.JS
+========
+
+Description:
+Core agent implementation file. Main bot class that integrates all components and manages the overall bot lifecycle and behavior.
+
+Purpose:
+- Main bot class and lifecycle management
+- Integrates all agent components
+- Manages Mineflayer bot instance
+- Coordinates subsystems (actions, conversation, memory)
+- Handles events and state changes
+- Provides high-level bot API
+
+Core Components:
+- Mineflayer bot connection
+- Action manager integration
+- Conversation system
+- Memory bank
+- Command processing
+- Event handling
+- State management
+
+Key Methods:
+- Bot initialization and connection
+- Event handlers (chat, health, inventory, etc.)
+- High-level action methods
+- State queries
+- Error handling and recovery
+
+Related Files:
+- src/agent/action_manager.js
+- src/agent/conversation.js
+- src/agent/memory_bank.js
+- src/process/init_agent.js
+- main.js

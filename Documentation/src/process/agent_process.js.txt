@@ -1,0 +1,40 @@
+AGENT_PROCESS.JS
+================
+
+Description:
+Manages agent process lifecycle and isolation. Handles spawning, monitoring, and managing bot processes.
+
+Purpose:
+- Manages bot process lifecycle
+- Handles process spawning
+- Monitors process health
+- Manages IPC communication
+- Handles process errors and crashes
+
+Process Management:
+- Process creation and initialization
+- Health monitoring
+- Resource management
+- Error handling
+- Graceful shutdown
+- Restart logic
+
+Features:
+- Process isolation
+- Inter-process communication
+- Resource limits
+- Crash recovery
+- Process pooling
+- State management
+
+Use Cases:
+- Multi-bot deployment
+- Process isolation for stability
+- Resource management
+- Fault tolerance
+- Scalability
+
+Related Files:
+- src/process/init_agent.js
+- main.js
+- src/agent/agent.js

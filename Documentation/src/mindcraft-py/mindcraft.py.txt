@@ -1,0 +1,40 @@
+MINDCRAFT.PY (mindcraft-py/)
+============================
+
+Description:
+Python library/API for Mindcraft. Provides Python interface to control and interact with Mindcraft bots.
+
+Purpose:
+- Python API for Mindcraft
+- Bot control from Python
+- Python integration layer
+- Programmatic bot control
+- Python-based automation
+
+API Features:
+- Bot initialization
+- Command execution
+- Event handling
+- Configuration management
+- State queries
+- Async/sync operations
+
+Python API:
+- Classes for bot control
+- Helper functions
+- Event callbacks
+- Context managers
+- Error handling
+
+Use Cases:
+- Python-based bot control
+- Data science integration
+- Automation scripts
+- Research experiments
+- Custom tooling
+
+Related Files:
+- src/mindcraft-py/example.py
+- src/mindcraft-py/init-mindcraft.js
+- requirements.txt
+- tasks/*.py (using this API)

@@ -1,0 +1,36 @@
+SINGLE_AGENT.JSON (basic/)
+==========================
+
+Description:
+Basic single-agent task definitions. Simple tasks for testing individual bot capabilities.
+
+Purpose:
+- Basic task examples
+- Single-bot testing
+- Simple scenarios
+- Functionality verification
+- Getting started tasks
+
+Task Types:
+- Movement tasks
+- Basic interactions
+- Simple crafting
+- Resource gathering
+- Communication tests
+
+Difficulty:
+- Entry-level tasks
+- Fundamental capabilities
+- Quick execution
+- Low complexity
+
+Use Cases:
+- Initial testing
+- Basic verification
+- Tutorial tasks
+- Quick checks
+- Debugging
+
+Related Files:
+- tasks/example_tasks.json
+- tasks/single_agent/

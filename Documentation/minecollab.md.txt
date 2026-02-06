@@ -1,0 +1,25 @@
+MINECOLLAB.MD
+=============
+
+Description:
+Documentation file explaining multi-agent collaboration features in Mindcraft. Details how multiple bots can work together in Minecraft environments.
+
+Purpose:
+- Explains multi-agent capabilities
+- Documents collaboration patterns
+- Provides setup instructions for multiple bots
+- Describes communication protocols
+- Offers examples and use cases
+
+Topics Covered:
+- Multi-agent architecture
+- Bot coordination mechanisms
+- Task distribution and collaboration
+- Configuration for multiple agents
+- Communication between bots
+- Example scenarios and workflows
+
+Related Files:
+- src/agent/npc/ (NPC agent implementations)
+- tasks/multiagent_crafting_tasks.json
+- tasks/human_ai_tasks.py

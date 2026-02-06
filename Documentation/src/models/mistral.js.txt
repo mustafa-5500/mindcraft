@@ -1,0 +1,39 @@
+MISTRAL.JS
+==========
+
+Description:
+Mistral AI integration. Implements API client for Mistral's language models.
+
+Purpose:
+- Connects to Mistral AI API
+- Implements Mistral protocol
+- Handles authentication
+- Manages Mistral features
+- Supports function calling
+
+Mistral Features:
+- European AI provider
+- Open-weight models
+- Strong performance
+- Function calling
+- Cost-effective
+- JSON mode
+
+Configuration:
+- Mistral API key
+- Model selection
+- Generation parameters
+- Function calling setup
+
+Supported Models:
+- Mistral 7B
+- Mixtral 8x7B
+- Mistral Medium
+- Mistral Large
+- Future Mistral models
+
+Related Files:
+- profiles/mistral.json
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

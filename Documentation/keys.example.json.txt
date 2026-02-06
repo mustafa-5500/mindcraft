@@ -1,0 +1,26 @@
+KEYS.EXAMPLE.JSON
+=================
+
+Description:
+Example template file showing the structure for API keys configuration. Users copy this to create their own keys.json file with actual credentials.
+
+Purpose:
+- Provides template for API key configuration
+- Shows required key structure for different AI providers
+- Documents supported API services
+- Guides users in setting up authentication
+- Prevents accidental credential commits (example only)
+
+Key Categories:
+- OpenAI API keys
+- Anthropic (Claude) keys
+- Google (Gemini) keys
+- Other AI service providers
+- Optional service credentials
+
+Security Note:
+This is an example file. Actual keys.json should never be committed to version control.
+
+Related Files:
+- settings.js
+- src/models/*.js (model implementations)

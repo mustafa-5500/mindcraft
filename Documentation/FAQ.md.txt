@@ -1,0 +1,24 @@
+FAQ.MD
+======
+
+Description:
+Frequently Asked Questions documentation file providing answers to common questions about Mindcraft installation, configuration, usage, and troubleshooting.
+
+Purpose:
+- Answers common user questions
+- Provides troubleshooting guidance
+- Explains configuration options
+- Offers usage tips and best practices
+- Links to additional resources
+
+Topics Covered:
+- Installation and setup issues
+- Configuration and customization
+- Model and API setup
+- Common errors and solutions
+- Feature explanations
+- Performance optimization
+
+Related Files:
+- README.md
+- minecollab.md

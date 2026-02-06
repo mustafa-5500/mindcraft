@@ -1,0 +1,35 @@
+GLHF.JS
+=======
+
+Description:
+GLHF (Good Luck Have Fun) AI platform integration. Connects to GLHF's model hosting service.
+
+Purpose:
+- Connects to GLHF API
+- Implements GLHF protocol
+- Handles authentication
+- Manages hosted models
+- Provides access to multiple models
+
+GLHF Features:
+- Multiple model access
+- Cost-effective hosting
+- Easy switching between models
+- Community models
+- Simple API
+
+Configuration:
+- GLHF API key
+- Model selection
+- Endpoint configuration
+- Generation parameters
+
+Supported Models:
+- Various hosted models on GLHF
+- Community fine-tuned models
+- Open-source models
+
+Related Files:
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

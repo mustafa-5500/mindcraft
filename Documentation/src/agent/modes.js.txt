@@ -1,0 +1,32 @@
+MODES.JS
+========
+
+Description:
+Implements different operational modes for the bot (autonomous, scripted, idle, etc.). Manages mode transitions and mode-specific behaviors.
+
+Purpose:
+- Defines bot operational modes
+- Manages mode transitions
+- Implements mode-specific behaviors
+- Handles mode state
+- Coordinates mode-based actions
+
+Available Modes:
+- Autonomous: Self-directed behavior
+- Idle: Minimal activity, waiting for commands
+- Scripted: Following predefined scripts
+- Task: Focused on specific task completion
+- Follow: Following a player
+- Guard: Protecting an area
+
+Mode Management:
+- Mode switching
+- State preservation
+- Transition handling
+- Mode-specific prompts
+- Behavior adjustments
+
+Related Files:
+- src/agent/agent.js
+- src/agent/self_prompter.js
+- src/agent/conversation.js

@@ -1,0 +1,40 @@
+EXAMPLE_TASKS.JSON
+==================
+
+Description:
+Example task definitions for testing and demonstration. Contains sample tasks showing task structure and format.
+
+Purpose:
+- Provides task examples
+- Demonstrates task format
+- Guides task creation
+- Testing reference
+- Documentation
+
+Task Examples:
+- Simple tasks
+- Complex multi-step tasks
+- Construction tasks
+- Crafting tasks
+- Cooking tasks
+- Multi-agent tasks
+
+Task Structure:
+- Task ID and name
+- Description
+- Initial conditions
+- Success criteria
+- Time limits
+- Required agents
+
+Use Cases:
+- Learning task format
+- Testing task system
+- Creating new tasks
+- Documentation
+- Validation
+
+Related Files:
+- tasks/evaluation_script.py
+- tasks/run_task_file.py
+- src/agent/tasks/tasks.js

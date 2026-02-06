@@ -1,0 +1,30 @@
+PRISMARINE-VIEWER+1.33.0.PATCH
+==============================
+
+Description:
+Patch file for the prismarine-viewer npm package (version 1.33.0). Contains modifications to the 3D world viewer component.
+
+Purpose:
+- Fixes rendering issues
+- Improves viewer performance
+- Adds custom visualization features
+- Enhances compatibility
+- Optimizes resource usage
+
+Viewer Enhancements:
+- Rendering optimizations
+- Camera control improvements
+- Entity visualization
+- Block rendering fixes
+- Memory management
+
+Patch Application:
+Applied automatically via patch-package during installation.
+
+Related Files:
+- package.json (prismarine-viewer dependency)
+- src/mindcraft/public/ (web interface)
+- Other prismarine patches
+
+Note:
+The viewer enables visual monitoring of the bot's perspective and world state.

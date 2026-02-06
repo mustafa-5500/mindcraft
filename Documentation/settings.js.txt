@@ -1,0 +1,29 @@
+SETTINGS.JS
+===========
+
+Description:
+Global settings and configuration file for the Mindcraft application. Contains default values, server settings, and system-wide parameters.
+
+Purpose:
+- Defines global application settings
+- Configures Minecraft server connection defaults
+- Sets system-wide parameters
+- Provides fallback configuration values
+- Manages feature flags and options
+
+Configuration Areas:
+- Server connection settings (host, port, version)
+- Bot behavior defaults
+- Model and API configurations
+- Memory and conversation settings
+- Debug and logging options
+- Feature toggles
+
+Usage:
+Settings defined here can be overridden by profile-specific configurations.
+
+Related Files:
+- main.js
+- src/agent/settings.js
+- profiles/*.json (profile-specific settings)
+- keys.example.json

@@ -1,0 +1,34 @@
+GOD_MODE.JSON
+=============
+
+Description:
+God mode profile configuration. Provides unrestricted bot capabilities with enhanced permissions and no limitations.
+
+Purpose:
+- Enables maximum bot capabilities
+- Removes all restrictions
+- Provides administrative powers
+- Allows unrestricted actions
+- Optimizes for testing and development
+
+God Mode Features:
+- Unrestricted command access
+- No resource constraints
+- Enhanced abilities
+- Administrative permissions
+- Debug and testing features
+- Instant action execution
+
+Use Cases:
+- Development and testing
+- Administrative tasks
+- Debugging bot behavior
+- Rapid prototyping
+- Demonstration purposes
+
+Warning:
+Should only be used in controlled environments. Not suitable for regular gameplay.
+
+Related Files:
+- profiles/defaults/_default.json
+- Other gameplay mode profiles

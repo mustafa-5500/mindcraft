@@ -1,0 +1,40 @@
+QUERIES.JS (commands/)
+======================
+
+Description:
+Defines query command handlers that allow the AI to retrieve information about the bot's state and environment.
+
+Purpose:
+- Defines information query commands
+- Retrieves bot and world state
+- Provides data to AI model
+- Formats query responses
+- Enables informed decision-making
+
+Query Categories:
+- Inventory queries (what items, how many)
+- Position queries (where am I, nearby entities)
+- World queries (blocks around, time of day)
+- Status queries (health, hunger, equipment)
+- Entity queries (nearby players, mobs)
+- Memory queries (recall information)
+
+Query Features:
+- Real-time state information
+- Formatted responses
+- Efficient data retrieval
+- Contextual information
+- Structured data output
+
+Use Cases:
+- AI decision-making
+- Situational awareness
+- Task planning
+- Resource checking
+- Environment analysis
+
+Related Files:
+- src/agent/commands/index.js
+- src/agent/commands/actions.js
+- src/agent/library/world.js
+- src/agent/library/full_state.js

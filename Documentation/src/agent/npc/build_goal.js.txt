@@ -1,0 +1,33 @@
+BUILD_GOAL.JS (npc/)
+====================
+
+Description:
+Implements building goal system for NPC agents. Defines goals and behaviors for construction tasks.
+
+Purpose:
+- Defines building goals for NPCs
+- Manages construction objectives
+- Coordinates building sequences
+- Handles blueprint following
+- Tracks building progress
+
+Building Goals:
+- Structure construction
+- Blueprint execution
+- Material gathering for builds
+- Multi-phase building
+- Collaborative construction
+
+Goal Features:
+- Goal definition and parameters
+- Progress tracking
+- Success conditions
+- Failure handling
+- Resource requirements
+- Time estimation
+
+Related Files:
+- src/agent/npc/controller.js
+- src/agent/npc/item_goal.js
+- src/agent/npc/construction/*.json
+- profiles/tasks/construction_profile.json

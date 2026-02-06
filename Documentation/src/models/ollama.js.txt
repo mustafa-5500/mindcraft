@@ -1,0 +1,41 @@
+OLLAMA.JS
+=========
+
+Description:
+Ollama integration. Implements API client for locally-hosted Ollama models.
+
+Purpose:
+- Connects to local Ollama server
+- Implements Ollama API protocol
+- Manages local model access
+- Handles model selection
+- Supports offline operation
+
+Ollama Features:
+- Local model hosting
+- Privacy (no data leaves machine)
+- Offline capability
+- Multiple model support
+- Easy model management
+- Free to use
+
+Configuration:
+- Ollama server URL (typically localhost:11434)
+- Model selection
+- Generation parameters
+- Context window settings
+
+Supported Models:
+- Llama 2, Llama 3
+- Mistral, Mixtral
+- CodeLlama
+- Gemma
+- Many other open models
+
+Installation:
+Requires Ollama to be installed locally. Models are pulled via Ollama CLI.
+
+Related Files:
+- profiles/llama.json
+- src/models/prompter.js
+- src/models/_model_map.js

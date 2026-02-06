@@ -1,0 +1,27 @@
+REQUIREMENTS.TXT
+================
+
+Description:
+Python dependencies file listing all required Python packages for the Mindcraft project's Python components.
+
+Purpose:
+- Lists Python package dependencies
+- Specifies version requirements
+- Enables reproducible Python environment setup
+- Used by pip for installation
+- Ensures consistent package versions across deployments
+
+Usage:
+pip install -r requirements.txt
+
+Common Packages:
+- Data analysis libraries
+- API client libraries
+- Utility packages
+- Testing frameworks
+
+Related Files:
+- src/mindcraft-py/mindcraft.py
+- src/mindcraft-py/example.py
+- tasks/*.py (Python task scripts)
+- Dockerfile (Python setup)

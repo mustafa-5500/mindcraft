@@ -1,0 +1,39 @@
+DATA.JS (npc/)
+==============
+
+Description:
+Stores data and configurations for NPC agents. Provides templates, constants, and reference data for NPC behaviors.
+
+Purpose:
+- Stores NPC configuration data
+- Provides behavior templates
+- Defines NPC constants
+- Manages reference data
+- Supplies default values
+
+Data Categories:
+- Goal templates
+- Item databases
+- Recipe information
+- Building patterns
+- Behavior presets
+- Task definitions
+
+Data Features:
+- Structured templates
+- Easy modification
+- Reusable patterns
+- Type definitions
+- Documentation
+
+Use Cases:
+- NPC initialization
+- Goal creation
+- Task definition
+- Behavior configuration
+- Reference lookups
+
+Related Files:
+- src/agent/npc/controller.js
+- src/agent/npc/build_goal.js
+- src/agent/npc/item_goal.js

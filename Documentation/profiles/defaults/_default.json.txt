@@ -1,0 +1,30 @@
+_DEFAULT.JSON
+=============
+
+Description:
+Base default configuration file containing core settings inherited by all other profiles. Defines fundamental bot behavior and parameters.
+
+Purpose:
+- Provides base configuration values
+- Sets default behavior parameters
+- Defines fallback settings
+- Establishes common configuration structure
+- Inherited by all profile variants
+
+Default Settings:
+- Basic bot parameters
+- Default conversation settings
+- Standard memory configuration
+- Common action preferences
+- Base system prompts
+- Default API parameters
+
+Usage:
+Other profiles extend or override these default settings with their specific configurations.
+
+Related Files:
+- profiles/defaults/assistant.json
+- profiles/defaults/creative.json
+- profiles/defaults/survival.json
+- profiles/defaults/god_mode.json
+- All other profile files

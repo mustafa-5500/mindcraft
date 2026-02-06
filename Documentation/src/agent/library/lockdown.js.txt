@@ -1,0 +1,39 @@
+LOCKDOWN.JS (library/)
+======================
+
+Description:
+Implements security and safety mechanisms to prevent harmful bot actions. Provides lockdown and restriction features.
+
+Purpose:
+- Prevents harmful actions
+- Implements safety restrictions
+- Manages permissions
+- Enforces action limits
+- Protects server and environment
+
+Lockdown Features:
+- Action blacklisting
+- Area restrictions
+- Command filtering
+- Grief prevention
+- Resource limits
+- Permission checks
+
+Protected Actions:
+- Destructive operations
+- Excessive resource usage
+- Spam prevention
+- Unauthorized access
+- Dangerous commands
+
+Configuration:
+- Lockdown levels
+- Allowed/blocked actions
+- Protected areas
+- Permission settings
+- Override mechanisms
+
+Related Files:
+- src/agent/action_manager.js
+- src/agent/commands/actions.js
+- src/agent/settings.js

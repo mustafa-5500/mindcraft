@@ -1,0 +1,39 @@
+AZURE.JS
+========
+
+Description:
+Azure OpenAI Service integration. Implements API client for Azure-hosted OpenAI models.
+
+Purpose:
+- Connects to Azure OpenAI Service
+- Implements Azure API protocol
+- Handles Azure authentication
+- Manages Azure-specific features
+- Supports enterprise deployments
+
+Azure Features:
+- Deployment-based model access
+- API version management
+- Azure AD authentication
+- Regional endpoints
+- Compliance features
+- Rate limiting
+
+Configuration:
+- Azure endpoint URL
+- Deployment name
+- API key or Azure AD token
+- API version
+- Resource parameters
+
+Supported Models:
+- GPT-3.5-turbo
+- GPT-4
+- GPT-4 Turbo
+- Custom deployments
+
+Related Files:
+- profiles/azure.json
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

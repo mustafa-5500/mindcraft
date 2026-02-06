@@ -1,0 +1,39 @@
+HUMAN_AI_TASKS.PY
+=================
+
+Description:
+Python script for managing human-AI collaboration tasks. Supports tasks where humans and AI bots work together.
+
+Purpose:
+- Manages human-AI collaboration
+- Coordinates mixed teams
+- Tracks collaborative performance
+- Handles human input
+- Evaluates teamwork
+
+Collaboration Features:
+- Human-bot coordination
+- Task distribution
+- Communication handling
+- Performance tracking
+- Collaboration metrics
+
+Task Management:
+- Mixed team setup
+- Role assignment
+- Task coordination
+- Progress monitoring
+- Result evaluation
+
+Metrics:
+- Collaboration effectiveness
+- Communication quality
+- Task completion
+- Team efficiency
+- Individual contributions
+
+Related Files:
+- tasks/running_human_ai.md
+- tasks/human_evaluation.js
+- tasks/construction_tasks/human_ai/
+- tasks/crafting_tasks/human_ai/

@@ -1,0 +1,31 @@
+NEW_ANALYZE_CONSTRUCTION_TASKS.PY
+==================================
+
+Description:
+Updated/improved version of construction task analysis script. Provides enhanced analysis of construction task performance.
+
+Purpose:
+- Enhanced construction analysis
+- Improved metrics
+- Better visualization
+- Updated evaluation methods
+- Advanced reporting
+
+Improvements:
+- New analysis methods
+- Better accuracy measurement
+- Enhanced visualizations
+- Additional metrics
+- Improved reporting
+
+Analysis Features:
+- Blueprint comparison
+- Block-by-block accuracy
+- Construction patterns
+- Efficiency metrics
+- Team coordination
+
+Related Files:
+- tasks/analyze_construction_tasks.py
+- tasks/construction_tasks/
+- Construction blueprints

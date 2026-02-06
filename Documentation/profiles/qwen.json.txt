@@ -1,0 +1,30 @@
+QWEN.JSON
+=========
+
+Description:
+Profile configuration for Qwen (Tongyi Qianwen) models from Alibaba Cloud. Configures bot to use Qwen language models.
+
+Purpose:
+- Configures Qwen model integration
+- Sets Alibaba Cloud parameters
+- Defines Qwen-specific settings
+- Manages Qwen authentication
+- Optimizes for Qwen capabilities
+
+Profile Settings:
+- Qwen model selection
+- API configuration
+- Generation parameters
+- Language settings
+- Context management
+
+Use Cases:
+- Qwen/Alibaba users
+- Chinese language support
+- Regional deployment
+- Alternative model provider
+- Specific Qwen features
+
+Related Files:
+- src/models/qwen.js
+- keys.example.json (Qwen API key)

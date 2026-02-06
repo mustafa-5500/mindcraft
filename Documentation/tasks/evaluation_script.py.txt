@@ -1,0 +1,41 @@
+EVALUATION_SCRIPT.PY
+====================
+
+Description:
+Main evaluation script for running task experiments. Executes tasks and collects performance data.
+
+Purpose:
+- Runs task experiments
+- Executes task sequences
+- Collects performance data
+- Manages test execution
+- Generates result files
+
+Evaluation Features:
+- Task execution automation
+- Performance measurement
+- Result collection
+- Error logging
+- Multi-run support
+- Configurable parameters
+
+Execution Flow:
+- Load task definitions
+- Initialize bot(s)
+- Execute tasks
+- Collect metrics
+- Save results
+- Generate reports
+
+Metrics Collected:
+- Task completion status
+- Execution time
+- Success/failure reasons
+- Resource usage
+- Error information
+
+Related Files:
+- tasks/run_task_file.py
+- tasks/example_tasks.json
+- tasks/analyse_results.py
+- src/mindcraft-py/mindcraft.py

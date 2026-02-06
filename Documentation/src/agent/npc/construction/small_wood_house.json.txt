@@ -1,0 +1,39 @@
+SMALL_WOOD_HOUSE.JSON (npc/construction/)
+==========================================
+
+Description:
+Blueprint definition for a small wooden house. Defines block placement patterns for a basic wood structure.
+
+Purpose:
+- Defines small wood house blueprint
+- Specifies wood block positions
+- Basic construction pattern
+- Starter house design
+- Wood building template
+
+Blueprint Contents:
+- Wood plank positions
+- Basic house structure
+- Door and window locations
+- Simple roof design
+- Material requirements (planks, logs)
+
+Structure Features:
+- Wooden walls (planks)
+- Compact footprint
+- Single room or small rooms
+- Basic roof
+- Easy to gather materials
+- Quick construction
+
+Use Cases:
+- Starter house
+- Wood construction testing
+- Early game building
+- Tutorial structures
+- Simple shelters
+
+Related Files:
+- src/agent/npc/build_goal.js
+- Other construction blueprints
+- profiles/tasks/construction_profile.json

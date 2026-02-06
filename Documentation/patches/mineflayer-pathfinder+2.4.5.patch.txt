@@ -1,0 +1,30 @@
+MINEFLAYER-PATHFINDER+2.4.5.PATCH
+==================================
+
+Description:
+Patch file for the mineflayer-pathfinder npm package (version 2.4.5). Contains custom modifications to the pathfinding plugin for Mineflayer.
+
+Purpose:
+- Improves pathfinding algorithms
+- Fixes navigation bugs
+- Adds custom movement behaviors
+- Optimizes performance
+- Ensures compatibility with Mindcraft agent
+
+Pathfinding Enhancements:
+- Custom goal types
+- Movement optimization
+- Obstacle handling improvements
+- Performance tuning
+- Edge case fixes
+
+Patch Application:
+Automatically applied during npm install via patch-package.
+
+Related Files:
+- package.json (mineflayer-pathfinder dependency)
+- src/agent/agent.js (pathfinding usage)
+- Other mineflayer patches
+
+Note:
+Pathfinding is critical for bot navigation. This patch ensures reliable movement.

@@ -1,0 +1,30 @@
+MINEFLAYER+4.33.0.PATCH
+=======================
+
+Description:
+Patch file for the core mineflayer npm package (version 4.33.0). Contains essential modifications to the main Mineflayer bot framework.
+
+Purpose:
+- Applies critical bug fixes
+- Adds custom functionality
+- Improves protocol handling
+- Enhances bot capabilities
+- Ensures stability and compatibility
+
+Core Modifications:
+- Protocol improvements
+- Event handling fixes
+- API enhancements
+- Performance optimizations
+- Compatibility fixes
+
+Patch Application:
+Automatically applied during npm install using patch-package.
+
+Related Files:
+- package.json (mineflayer dependency)
+- src/agent/agent.js (mineflayer integration)
+- Other mineflayer-related patches
+
+Note:
+Mineflayer is the core library for Minecraft bot functionality. This patch ensures it works correctly with Mindcraft.

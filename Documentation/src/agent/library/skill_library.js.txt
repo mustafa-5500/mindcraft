@@ -1,0 +1,41 @@
+SKILL_LIBRARY.JS (library/)
+===========================
+
+Description:
+Manages the collection of learned and available skills. Provides skill storage, retrieval, and organization.
+
+Purpose:
+- Stores learned skills
+- Manages skill library
+- Organizes skills by category
+- Provides skill lookup
+- Handles skill updates
+- Enables skill sharing
+
+Skill Management:
+- Skill registration
+- Categorization
+- Search and retrieval
+- Skill metadata
+- Version management
+- Skill dependencies
+
+Skill Categories:
+- Movement skills
+- Building skills
+- Crafting skills
+- Combat skills
+- Resource gathering
+- Communication skills
+
+Operations:
+- Add new skills
+- Update existing skills
+- Remove obsolete skills
+- Query skills by category
+- Export/import skills
+
+Related Files:
+- src/agent/library/skills.js
+- src/agent/coder.js
+- src/agent/action_manager.js

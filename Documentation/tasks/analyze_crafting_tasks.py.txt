@@ -1,0 +1,37 @@
+ANALYZE_CRAFTING_TASKS.PY
+=========================
+
+Description:
+Python script for analyzing crafting task performance. Evaluates item crafting task results.
+
+Purpose:
+- Analyzes crafting task results
+- Evaluates recipe execution
+- Measures crafting efficiency
+- Compares crafting approaches
+- Generates crafting reports
+
+Analysis Metrics:
+- Crafting success rate
+- Time to craft items
+- Resource gathering efficiency
+- Recipe knowledge
+- Multi-agent performance
+
+Crafting Evaluation:
+- Recipe execution accuracy
+- Material efficiency
+- Tool usage
+- Collaboration patterns
+- Error analysis
+
+Output:
+- Crafting performance reports
+- Success rate metrics
+- Efficiency measurements
+- Error categorization
+
+Related Files:
+- tasks/crafting_tasks/
+- tasks/multiagent_crafting_tasks.json
+- profiles/tasks/crafting_profile.json

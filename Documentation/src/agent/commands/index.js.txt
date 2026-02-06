@@ -1,0 +1,31 @@
+INDEX.JS (commands/)
+====================
+
+Description:
+Main entry point for command system. Aggregates and exports all available commands (actions and queries) for the AI model.
+
+Purpose:
+- Aggregates all commands
+- Exports unified command interface
+- Manages command registration
+- Provides command metadata
+- Coordinates action and query systems
+
+Command Organization:
+- Action commands (from actions.js)
+- Query commands (from queries.js)
+- Command categorization
+- Function schema generation
+- Documentation aggregation
+
+Integration:
+- Used by conversation system
+- Provides function definitions to AI
+- Handles command dispatch
+- Manages command results
+
+Related Files:
+- src/agent/commands/actions.js
+- src/agent/commands/queries.js
+- src/agent/conversation.js
+- src/models/prompter.js

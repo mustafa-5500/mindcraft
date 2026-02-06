@@ -1,0 +1,31 @@
+CRAFTING_TRAIN.JSON (single_agent/)
+===================================
+
+Description:
+Training task set for single-agent crafting. Contains tasks for training and evaluating individual bot crafting capabilities.
+
+Purpose:
+- Training tasks for crafting
+- Single-agent focus
+- Skill development
+- Performance baseline
+- Evaluation dataset
+
+Task Contents:
+- Basic crafting tasks
+- Progressive difficulty
+- Comprehensive coverage
+- Standard scenarios
+- Training progression
+
+Use Cases:
+- Bot training
+- Skill assessment
+- Baseline performance
+- Individual evaluation
+- Capability testing
+
+Related Files:
+- tasks/crafting_tasks/
+- tasks/multiagent_crafting_tasks.json
+- profiles/tasks/crafting_profile.json

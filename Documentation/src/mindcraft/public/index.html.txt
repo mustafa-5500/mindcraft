@@ -1,0 +1,39 @@
+INDEX.HTML (public/)
+====================
+
+Description:
+Main HTML file for the Mindserver web interface. Provides the browser-based UI for controlling and monitoring bots.
+
+Purpose:
+- Web interface entry point
+- Bot control dashboard
+- Visual monitoring
+- Configuration interface
+- User interaction
+
+UI Features:
+- Bot status display
+- Command input
+- Chat history view
+- Configuration forms
+- Multi-bot management
+- Real-time updates
+
+Interface Sections:
+- Bot list and status
+- Chat/conversation view
+- Command controls
+- Settings panel
+- Vision viewer (if enabled)
+- Performance metrics
+
+Technologies:
+- HTML5
+- JavaScript
+- CSS
+- WebSocket client
+- Real-time updates
+
+Related Files:
+- src/mindcraft/mindserver.js
+- src/mindcraft/public/settings_spec.json

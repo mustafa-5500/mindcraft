@@ -1,0 +1,30 @@
+PROTODEF+1.19.0.PATCH
+=====================
+
+Description:
+Patch file for the protodef npm package (version 1.19.0). Contains modifications to the protocol definition library used for Minecraft protocol handling.
+
+Purpose:
+- Fixes protocol parsing issues
+- Adds custom protocol definitions
+- Improves serialization/deserialization
+- Ensures protocol compatibility
+- Handles edge cases
+
+Protocol Improvements:
+- Packet parsing fixes
+- Data type handling
+- Protocol version support
+- Error handling
+- Performance optimizations
+
+Patch Application:
+Automatically applied during npm install via patch-package.
+
+Related Files:
+- package.json (protodef dependency)
+- Other prismarine/minecraft-protocol packages
+- Minecraft protocol handling code
+
+Note:
+ProtoDef is fundamental for Minecraft network protocol communication. This patch ensures correct packet handling.

@@ -1,0 +1,31 @@
+ANDY-4-REASONING.JSON
+=====================
+
+Description:
+Profile configuration for Andy bot with enhanced reasoning capabilities using GPT-4 or similar advanced models. Emphasizes logical thinking and problem-solving.
+
+Purpose:
+- Configures Andy with reasoning-focused behavior
+- Uses advanced AI models for complex decision-making
+- Optimizes for problem-solving tasks
+- Enhances logical thinking capabilities
+- Balances performance with reasoning depth
+
+Profile Settings:
+- Model: Advanced reasoning model (GPT-4, etc.)
+- Reasoning parameters and prompts
+- Memory and context settings
+- Task-specific configurations
+- Response generation settings
+
+Use Cases:
+- Complex problem solving
+- Strategic planning
+- Multi-step task execution
+- Logical reasoning tasks
+- Decision-making scenarios
+
+Related Files:
+- profiles/andy-4.json
+- andy.json (root config)
+- src/models/ (model implementations)

@@ -1,0 +1,29 @@
+MINECRAFT-DATA+3.97.0.PATCH
+===========================
+
+Description:
+Patch file for the minecraft-data npm package (version 3.97.0). Contains modifications and fixes applied to the upstream minecraft-data library.
+
+Purpose:
+- Applies custom fixes to minecraft-data package
+- Addresses bugs or incompatibilities
+- Adds custom functionality or data
+- Ensures compatibility with Mindcraft
+- Maintains modifications across package updates
+
+Patch Application:
+Automatically applied by package managers (npm/yarn) during installation using patch-package.
+
+Contents:
+- Code modifications
+- Data corrections
+- Bug fixes
+- Feature additions
+
+Related Files:
+- package.json (minecraft-data dependency)
+- Other .patch files in patches/
+- node_modules/minecraft-data/ (target location)
+
+Note:
+This patch is managed by patch-package. Modifications are version-specific.

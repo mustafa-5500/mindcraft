@@ -1,0 +1,30 @@
+GEMINI.JSON
+===========
+
+Description:
+Profile configuration for Google's Gemini AI model. Configures bot to use Gemini Pro or other Gemini variants.
+
+Purpose:
+- Configures Gemini model integration
+- Sets Google AI Studio parameters
+- Defines Gemini-specific settings
+- Manages Google authentication
+- Optimizes for Gemini capabilities
+
+Profile Settings:
+- Gemini model variant (Pro, Ultra, etc.)
+- Generation configuration
+- Safety settings
+- Context window usage
+- API parameters
+
+Use Cases:
+- Google Gemini users
+- Multimodal capabilities
+- Google Cloud integration
+- Alternative model provider
+- Free tier usage
+
+Related Files:
+- src/models/gemini.js
+- keys.example.json (Google API key)

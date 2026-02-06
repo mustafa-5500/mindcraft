@@ -1,0 +1,30 @@
+INIT-MINDCRAFT.JS (mindcraft-py/)
+==================================
+
+Description:
+JavaScript initialization script for Python integration. Bridges Python code with the JavaScript Mindcraft system.
+
+Purpose:
+- Initializes Mindcraft for Python
+- Bridges Python and JavaScript
+- Sets up communication
+- Configures integration
+- Manages interop
+
+Integration Features:
+- Python-JavaScript bridge
+- IPC communication
+- Shared state management
+- Event forwarding
+- Error handling
+
+Bridge Functionality:
+- Command forwarding
+- Result passing
+- Event synchronization
+- Configuration sharing
+
+Related Files:
+- src/mindcraft-py/mindcraft.py
+- src/mindcraft-py/example.py
+- src/mindcraft/mindcraft.js

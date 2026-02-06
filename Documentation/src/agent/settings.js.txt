@@ -1,0 +1,40 @@
+SETTINGS.JS
+===========
+
+Description:
+Agent-specific settings and configuration management. Handles loading, validation, and merging of settings from various sources.
+
+Purpose:
+- Loads and manages agent settings
+- Merges profile and global settings
+- Validates configuration
+- Provides settings API
+- Handles setting defaults
+- Manages setting overrides
+
+Settings Categories:
+- Model and API configuration
+- Behavior parameters
+- Memory settings
+- Conversation configuration
+- Action preferences
+- Mode settings
+
+Settings Sources:
+- Global settings.js
+- Profile JSON files
+- Command-line overrides
+- Runtime modifications
+
+Operations:
+- Load settings from files
+- Merge multiple configurations
+- Validate settings
+- Provide setting access
+- Update settings at runtime
+
+Related Files:
+- settings.js (global)
+- profiles/*.json
+- src/agent/agent.js
+- main.js

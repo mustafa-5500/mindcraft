@@ -1,0 +1,22 @@
+DOCKER-COMPOSE.YML
+==================
+
+Description:
+Docker Compose configuration file that orchestrates multiple containers for the Mindcraft application. Defines services, networks, volumes, and dependencies for containerized deployment.
+
+Purpose:
+- Configures container services for the Mindcraft bot system
+- Defines network connectivity between containers
+- Manages volume mounts for persistent data
+- Sets up environment variables and service dependencies
+- Enables easy deployment and scaling
+
+Key Components:
+- Service definitions (bot instances, databases, etc.)
+- Network configuration
+- Volume mappings
+- Environment variable management
+
+Related Files:
+- Dockerfile
+- Tasks.Dockerfile

@@ -1,0 +1,49 @@
+MINDSERVER.JS
+=============
+
+Description:
+Implements the Mindserver web interface and API server. Provides web-based control and monitoring for Mindcraft bots.
+
+Purpose:
+- Web server for bot interface
+- API endpoints for bot control
+- Real-time bot monitoring
+- Multi-bot management
+- WebSocket communication
+
+Mindserver Features:
+- Web-based UI
+- Bot status display
+- Command interface
+- Event streaming
+- Multi-bot support
+- Configuration interface
+
+API Endpoints:
+- Bot control commands
+- Status queries
+- Configuration updates
+- Event subscriptions
+- File management
+
+Technologies:
+- Express.js server
+- WebSocket connections
+- REST API
+- Static file serving
+
+Related Files:
+- src/mindcraft/mcserver.js
+- src/mindcraft/public/ (web interface)
+- src/agent/mindserver_proxy.js
+
+In-Depth Overview
+=================
+
+The Central hub for communication between all agent processes. The api to control from other languages and remote users. host for webapp.
+
+AgentConnection Contructor: 
+    The connection object for each agent, containing the socket, the settings the agent needs for the server, a boolean indicating whether the agent is connected to the server or not, the state of the agent, and a viewing port for the agent. The contructor only has one setter, the settings setter.
+
+registerAgent Function:
+    Function taking a settings object and viewer port as the input, creates a new agent connection object, store the agent connection object in the const array for the mind server, called agent_connection. The key for the array is the name of the agent, the name comes from the profile attribute of the given settings object, which is the settings object for the agent.

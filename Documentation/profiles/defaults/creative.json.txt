@@ -1,0 +1,31 @@
+CREATIVE.JSON
+=============
+
+Description:
+Creative mode profile configuration. Optimizes bot behavior for creative mode gameplay, focusing on building and exploration.
+
+Purpose:
+- Configures behavior for creative mode
+- Emphasizes building and creativity
+- Removes survival constraints
+- Enables experimental behaviors
+- Optimizes for construction tasks
+
+Creative Mode Features:
+- Unlimited resources mindset
+- Building-focused actions
+- Experimental and creative behavior
+- No survival concerns (hunger, health)
+- Flight and creative abilities
+
+Use Cases:
+- Creative building projects
+- Large-scale construction
+- Artistic endeavors
+- Experimental gameplay
+- Testing and prototyping
+
+Related Files:
+- profiles/defaults/_default.json
+- profiles/defaults/survival.json
+- profiles/tasks/construction_profile.json

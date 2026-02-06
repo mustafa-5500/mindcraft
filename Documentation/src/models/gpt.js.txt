@@ -1,0 +1,42 @@
+GPT.JS
+======
+
+Description:
+OpenAI GPT integration. Implements API client for OpenAI's GPT models (GPT-3.5, GPT-4, GPT-4 Turbo).
+
+Purpose:
+- Connects to OpenAI API
+- Implements OpenAI protocol
+- Handles GPT-specific features
+- Manages function calling
+- Supports vision (GPT-4V)
+
+GPT Features:
+- Multiple model variants
+- Function/tool calling
+- Vision capabilities (GPT-4V)
+- JSON mode
+- Reproducible outputs (seed)
+- Streaming support
+
+Configuration:
+- OpenAI API key
+- Model selection (gpt-3.5-turbo, gpt-4, gpt-4-turbo, etc.)
+- Temperature and creativity
+- Max tokens
+- Function calling setup
+- System prompts
+
+Supported Models:
+- GPT-3.5 Turbo
+- GPT-4
+- GPT-4 Turbo
+- GPT-4 Vision
+- GPT-4o
+- Future GPT versions
+
+Related Files:
+- profiles/gpt.json
+- profiles/andy-4.json
+- keys.example.json
+- src/models/prompter.js

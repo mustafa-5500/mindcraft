@@ -1,0 +1,29 @@
+MERCURY.JSON
+============
+
+Description:
+Profile configuration for Mercury model/service. Custom or experimental model configuration.
+
+Purpose:
+- Configures Mercury model integration
+- Defines custom model parameters
+- Sets experimental features
+- Manages specific service settings
+- Optimizes for Mercury capabilities
+
+Profile Settings:
+- Model selection and endpoints
+- API configuration
+- Generation parameters
+- Custom settings
+- Feature flags
+
+Use Cases:
+- Experimental features
+- Custom model deployments
+- Specific service requirements
+- Testing configurations
+- Alternative providers
+
+Related Files:
+- src/models/mercury.js

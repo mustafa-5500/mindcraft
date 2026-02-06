@@ -1,0 +1,30 @@
+MERCURY.JS
+==========
+
+Description:
+Mercury AI integration. Implements API client for Mercury AI service.
+
+Purpose:
+- Connects to Mercury API
+- Implements Mercury protocol
+- Handles authentication
+- Manages Mercury features
+- Optimizes for specific use cases
+
+Mercury Features:
+- Specialized AI capabilities
+- Custom model access
+- Optimized inference
+- Specific feature set
+
+Configuration:
+- Mercury API credentials
+- Model selection
+- Service parameters
+- Generation settings
+
+Related Files:
+- profiles/mercury.json
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

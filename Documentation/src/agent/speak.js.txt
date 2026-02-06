@@ -1,0 +1,40 @@
+SPEAK.JS
+========
+
+Description:
+Handles bot speech and chat message sending. Manages message formatting, rate limiting, and chat protocols.
+
+Purpose:
+- Sends chat messages to server
+- Formats messages appropriately
+- Implements rate limiting
+- Handles message queue
+- Manages whispers and broadcasts
+- Prevents spam
+
+Speaking Features:
+- Public chat messages
+- Private messages (whispers)
+- Message formatting
+- Emoji and special character handling
+- Message length limits
+- Queue management
+
+Rate Limiting:
+- Message frequency limits
+- Anti-spam protection
+- Queue overflow handling
+- Priority messaging
+- Delayed sending
+
+Message Types:
+- General chat
+- Player-directed messages
+- Announcements
+- Responses
+- Status updates
+
+Related Files:
+- src/agent/agent.js
+- src/agent/conversation.js
+- src/agent/commands/

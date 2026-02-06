@@ -1,0 +1,44 @@
+VISION_INTERPRETER.JS (vision/)
+===============================
+
+Description:
+Interprets visual input from the camera and provides vision-based context to the AI. Integrates vision with language models.
+
+Purpose:
+- Interprets visual data
+- Provides image context to AI
+- Enables multimodal understanding
+- Analyzes screenshots
+- Generates visual descriptions
+
+Vision Features:
+- Image to text conversion
+- Visual question answering
+- Object detection
+- Scene understanding
+- Multimodal prompting
+
+AI Integration:
+- Vision-enabled model support
+- Image encoding for API
+- Multimodal prompts
+- Visual context injection
+- Response interpretation
+
+Supported Models:
+- GPT-4 Vision
+- Claude with vision
+- Gemini with vision
+- Other multimodal models
+
+Use Cases:
+- Visual understanding
+- Environment perception
+- Navigation assistance
+- Object recognition
+- Situation assessment
+
+Related Files:
+- src/agent/vision/camera.js
+- src/agent/conversation.js
+- src/models/ (vision-enabled models)

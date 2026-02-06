@@ -1,0 +1,33 @@
+MATH.JS (utils/)
+================
+
+Description:
+Mathematical utilities and helper functions. Provides vector operations, distance calculations, and geometric utilities.
+
+Purpose:
+- Vector mathematics
+- Distance calculations
+- Geometric operations
+- Position utilities
+- Angle calculations
+
+Math Functions:
+- Vector operations (add, subtract, multiply)
+- Distance calculations (Euclidean, Manhattan)
+- Angle computations
+- Normalization
+- Interpolation
+- Coordinate transformations
+
+Use Cases:
+- Pathfinding calculations
+- Position comparisons
+- Movement planning
+- Spatial analysis
+- Building calculations
+- Targeting and aiming
+
+Related Files:
+- src/agent/library/world.js
+- src/agent/library/skills.js
+- src/agent/npc/controller.js

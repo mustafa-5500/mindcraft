@@ -1,0 +1,27 @@
+EXECTEMPLATE.JS
+===============
+
+Description:
+Template file for executing bot commands and scripts. Provides a standardized structure for creating executable bot behavior scripts.
+
+Purpose:
+- Serves as a template for executable scripts
+- Provides boilerplate code structure
+- Demonstrates best practices for bot command execution
+- Shows proper error handling patterns
+- Guides implementation of custom bot behaviors
+
+Template Features:
+- Standard imports and setup
+- Error handling structure
+- Bot command execution patterns
+- Async/await patterns
+- Logging and debugging
+
+Usage:
+Copy this template when creating new executable bot scripts.
+
+Related Files:
+- bots/lintTemplate.js
+- src/agent/agent.js
+- src/agent/action_manager.js

@@ -1,0 +1,37 @@
+GROK.JS
+=======
+
+Description:
+xAI Grok integration. Implements API client for Grok language models.
+
+Purpose:
+- Connects to xAI API
+- Implements Grok protocol
+- Handles authentication
+- Manages Grok features
+- Real-time information access
+
+Grok Features:
+- Real-time knowledge (X/Twitter integration)
+- Strong reasoning
+- Conversational abilities
+- Code generation
+- Multiple model variants
+
+Configuration:
+- xAI API key
+- API endpoint
+- Model selection
+- Generation parameters
+- Context settings
+
+Supported Models:
+- Grok-1
+- Grok-2
+- Future Grok versions
+
+Related Files:
+- profiles/grok.json
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

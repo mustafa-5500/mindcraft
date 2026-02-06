@@ -1,0 +1,30 @@
+AZURE.JSON
+==========
+
+Description:
+Profile configuration for using Azure OpenAI Service models. Configures bot to connect to Azure-hosted AI models.
+
+Purpose:
+- Configures Azure OpenAI integration
+- Sets Azure-specific API parameters
+- Defines deployment names and endpoints
+- Manages Azure authentication
+- Optimizes for Azure infrastructure
+
+Profile Settings:
+- Azure deployment name
+- API version and endpoint
+- Authentication settings
+- Model-specific parameters
+- Rate limiting and retry logic
+
+Use Cases:
+- Enterprise deployments
+- Azure cloud infrastructure
+- Compliance requirements
+- Custom model deployments
+- Regional availability
+
+Related Files:
+- src/models/azure.js
+- keys.example.json (Azure credentials)

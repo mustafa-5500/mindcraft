@@ -1,0 +1,39 @@
+EXPERIMENT_SCRIPT.SH
+====================
+
+Description:
+Shell script for running task experiments. Automates experiment execution with different configurations.
+
+Purpose:
+- Automates experiment runs
+- Manages multiple configurations
+- Batch execution
+- Result organization
+- Environment setup
+
+Script Features:
+- Multiple experiment runs
+- Configuration variations
+- Result collection
+- Log management
+- Error handling
+- Automation
+
+Experiment Management:
+- Setup environment
+- Run experiments
+- Collect results
+- Organize output
+- Cleanup
+
+Use Cases:
+- Batch testing
+- Configuration comparison
+- Performance benchmarking
+- Automated evaluation
+- Research experiments
+
+Related Files:
+- tasks/evaluation_script.py
+- tasks/multi_data_collection_script.py
+- Task definition files

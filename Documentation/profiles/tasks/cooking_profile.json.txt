@@ -1,0 +1,32 @@
+COOKING_PROFILE.JSON
+====================
+
+Description:
+Task-specific profile optimized for cooking and food preparation tasks. Configures bot behavior for efficient food production.
+
+Purpose:
+- Optimizes for cooking tasks
+- Configures food preparation behaviors
+- Manages ingredient gathering
+- Enhances recipe knowledge
+- Improves cooking efficiency
+
+Cooking Features:
+- Recipe understanding
+- Ingredient management
+- Furnace and cooking equipment usage
+- Food item recognition
+- Hunger management
+- Efficient cooking sequences
+
+Use Cases:
+- Food production tasks
+- Survival food management
+- Cooking experiments
+- Recipe following
+- Cooking task evaluations
+
+Related Files:
+- profiles/defaults/survival.json
+- tasks/cooking_tasks/
+- tasks/analyze_cooking_tasks.py

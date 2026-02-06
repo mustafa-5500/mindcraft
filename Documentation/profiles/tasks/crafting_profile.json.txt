@@ -1,0 +1,34 @@
+CRAFTING_PROFILE.JSON
+=====================
+
+Description:
+Task-specific profile optimized for crafting tasks. Configures bot behavior for efficient item crafting and recipe management.
+
+Purpose:
+- Optimizes for crafting tasks
+- Configures crafting-specific behaviors
+- Manages recipe knowledge
+- Enhances resource gathering for crafting
+- Improves crafting efficiency
+
+Crafting Features:
+- Recipe database understanding
+- Crafting table usage
+- Material requirement calculation
+- Tool crafting priorities
+- Efficient crafting sequences
+- Resource optimization
+
+Use Cases:
+- Item crafting tasks
+- Tool and equipment production
+- Crafting experiments
+- Recipe execution
+- Crafting task evaluations
+- Multi-agent crafting scenarios
+
+Related Files:
+- profiles/defaults/survival.json
+- tasks/crafting_tasks/
+- tasks/analyze_crafting_tasks.py
+- tasks/multiagent_crafting_tasks.json

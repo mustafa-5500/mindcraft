@@ -1,0 +1,34 @@
+_MODEL_MAP.JS
+=============
+
+Description:
+Maps model names to their implementation modules. Provides model discovery and routing for the Mindcraft system.
+
+Purpose:
+- Maps model names to implementations
+- Provides model registry
+- Enables model discovery
+- Routes model requests
+- Manages model aliases
+
+Model Mapping:
+- Model identifier to module mapping
+- Provider associations
+- Model variant routing
+- Alias handling
+- Default selections
+
+Supported Providers:
+- OpenAI (GPT)
+- Anthropic (Claude)
+- Google (Gemini)
+- Azure OpenAI
+- Local models (Ollama, vLLM)
+- Cloud providers (Replicate, HuggingFace)
+- Many others
+
+Related Files:
+- All src/models/*.js files
+- src/models/prompter.js
+- src/agent/conversation.js
+- profiles/*.json

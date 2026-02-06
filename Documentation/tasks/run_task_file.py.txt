@@ -1,0 +1,36 @@
+RUN_TASK_FILE.PY
+================
+
+Description:
+Python script for running tasks from task definition files. Executes tasks specified in JSON files.
+
+Purpose:
+- Runs tasks from files
+- Loads task definitions
+- Executes task sequences
+- Manages task execution
+- Collects results
+
+Execution Features:
+- JSON task file loading
+- Task validation
+- Execution management
+- Progress monitoring
+- Result collection
+- Error handling
+
+Usage:
+python run_task_file.py <task_file.json>
+
+Task Execution:
+- Load task file
+- Validate task format
+- Initialize environment
+- Execute tasks
+- Save results
+
+Related Files:
+- tasks/evaluation_script.py
+- tasks/example_tasks.json
+- All task JSON files
+- src/mindcraft-py/mindcraft.py

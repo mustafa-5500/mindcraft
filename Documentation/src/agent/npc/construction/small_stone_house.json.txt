@@ -1,0 +1,39 @@
+SMALL_STONE_HOUSE.JSON (npc/construction/)
+===========================================
+
+Description:
+Blueprint definition for a small stone house. Defines block placement patterns for a durable stone structure.
+
+Purpose:
+- Defines small stone house blueprint
+- Specifies stone block positions
+- Durable construction pattern
+- Compact house design
+- Stone building template
+
+Blueprint Contents:
+- Stone block positions
+- Basic house layout
+- Door and window placements
+- Roof structure
+- Material list (stone, cobblestone, etc.)
+
+Structure Features:
+- Stone/cobblestone walls
+- Compact design
+- Basic room layout
+- Simple roof
+- Durable materials
+- Fire-resistant
+
+Use Cases:
+- Permanent housing
+- Stone construction testing
+- Survival mode building
+- Durable shelters
+- Mid-game structures
+
+Related Files:
+- src/agent/npc/build_goal.js
+- Other construction blueprints
+- profiles/tasks/construction_profile.json

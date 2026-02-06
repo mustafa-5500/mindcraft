@@ -1,0 +1,37 @@
+ANALYZE_COOKING_TASKS.PY
+========================
+
+Description:
+Python script for analyzing cooking task performance. Evaluates food preparation task results.
+
+Purpose:
+- Analyzes cooking task results
+- Evaluates recipe execution
+- Measures cooking efficiency
+- Compares cooking methods
+- Generates cooking reports
+
+Analysis Metrics:
+- Recipe success rate
+- Cooking time
+- Resource efficiency
+- Ingredient management
+- Multi-agent coordination
+
+Cooking Evaluation:
+- Recipe accuracy
+- Food production rate
+- Error patterns
+- Collaboration effectiveness
+- Time efficiency
+
+Output:
+- Cooking performance reports
+- Recipe execution metrics
+- Efficiency analysis
+- Collaboration assessment
+
+Related Files:
+- tasks/cooking_tasks/
+- src/agent/tasks/cooking_tasks.js
+- profiles/tasks/cooking_profile.json

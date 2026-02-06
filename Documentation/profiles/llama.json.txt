@@ -1,0 +1,30 @@
+LLAMA.JSON
+==========
+
+Description:
+Profile configuration for Meta's LLaMA models. Configures bot to use LLaMA 2, LLaMA 3, or other LLaMA variants.
+
+Purpose:
+- Configures LLaMA model integration
+- Sets parameters for local or hosted LLaMA
+- Defines LLaMA-specific settings
+- Optimizes for open-source models
+- Manages LLaMA deployment options
+
+Profile Settings:
+- LLaMA model variant (7B, 13B, 70B, etc.)
+- Quantization settings
+- Generation parameters
+- Context window configuration
+- Deployment method (local, API)
+
+Use Cases:
+- Open-source model preference
+- Local deployment
+- Privacy requirements
+- Custom model training
+- Cost optimization
+
+Related Files:
+- src/models/ollama.js (local deployment)
+- src/models/replicate.js (hosted)

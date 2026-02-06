@@ -1,0 +1,76 @@
+MINDCRAFT.JS
+============
+
+Description:
+Core Mindcraft system integration file. Coordinates the overall Mindcraft architecture and component integration.
+
+Purpose:
+- Main Mindcraft system coordination
+- Component integration
+- System initialization
+- Service orchestration
+- API coordination
+
+System Components:
+- Agent system integration
+- Server management
+- Model coordination
+- Event system
+- Configuration management
+
+Responsibilities:
+- System startup
+- Component initialization
+- Service coordination
+- Error handling
+- Shutdown management
+
+Related Files:
+- src/mindcraft/mindserver.js
+- src/mindcraft/mcserver.js
+- src/agent/agent.js
+- main.js
+
+In-Depth Overview
+=================
+
+Mindcraft.js Body: The code outside any function. 
+    
+    Imports: From mindserver.js; createMindServer, registerAgent, numStateListeners. From process/agent_process.js; AgentProcess. From mcsever.js; getServer. From open; open.
+
+        MindServer.js Notes here: Documentation\src\mindcraft\mindserver.js.txt
+        Agent_Process.js Notes here: Documentation\src\process\agent_process.js.txt
+        MCServer.js Notes here: Documentation\src\mindcraft\mcserver.js.txt
+
+    Initialized variables:
+
+        mindserver: The mindcraft server object, used in the exported async function within this file.
+        connected: Boolean representing whether the MindCraft server is connected or not.
+        agent_processes: An array, holding the processes the agent is doing or are to be done.
+        agent_count: counter for how many agents are running
+        mindserver_port: Port number for where the MindCraft server is running.
+
+            TODO: Research why they chose to use JavaScript, is Javascript good for running servers? Perhaps its because they can easily pass around JavaScript code in the form of JSONs, which is a mode that the AI agents can operate in.
+
+Exported async function init: The Mindcraft object initialization. Initialization only happens if the MindCraft object is not connected to the server, connection is recorded by the connected boolean. From main.js there is only one instance of a MindCraft object created. Therefore we can assume only one instance of a MindServer object can be created as well.
+
+    Inputs: 
+        host_public: A boolean, with a default value of false. Represents whether the minecraft server that the MindCraft instance is connecting to is public or private.
+        port: An integer, representing the local port that the MindCraft server is running on, default value is 8080.
+        auto_open_ui: A boolean, with a default value of true. Assuming that it represents whether Minecraft server ui is opened or not.
+
+    Initialization Check: Only one MindCraft object can be initialized, therefore the MindCraft object is a singleton, with respect to the over Mindcraft application run through main.js. To maintain the singleton attribute, the initialization function can only occur if the connected boolean is false, if it is already connected then no other MindCraft instance can be created. 
+
+        Question: Is this connection related to the ingame connection of each MindCraft agent? From main.js it showed that multiple MindCraft Agent instances can exist, therefore the case where some MindCraft Agents are connected while others are not connected can also occur.
+
+        Question: If the single MindCraft object, and therefore single MindCraft Server can have multiple Agents, then does the Mindcraft server only go over information relay between the in-game server and the Agents? Perhaps the Agent objects have functions to cover Agent specific task and information mapping. So for our future ideas the main area to implement improvements related to the agents, including tools to initiated continous learning on the AI models, will be part of the Agent objects. Since these objects will be created for each Agent, and therefore the code replicated and isolated to each agent.
+
+        Future Ideas: For each agent give them a vector database, so the input and output of the AI model, for each frame of gameplay can be stored, now that can quickly take up a large amount of space, so we might need to do some information culling through different algorithms. Perhaps the oldest accessed vector map is deleted first? Or the vector mapping with the most nearest neighbours, this being the idea that if the agent needs to use its database to re-learn stuff, if there are a lot of data really close together in the vector space, and their outputs are really close together, then the patterns, and therefore abstract knowledge they represent is similar, so reducing their number will have negligdable side-effects.
+
+    MindServer Creation: The MindServer instance is created using the createMindServer function from mindserver.js. The createMindServer function takes the boolean input, host_public, indicating whether the Agents will be connecting to a public or private Minecraft server. And takes the input, port, which is the local port for where the MindServer object is running from. Once the MindServer object is created the MindCraft object's mindserver_port varibale stores the MindServer's local port. The MindCraft object's connected variable becomes true, indicating that the MindServer has been initialized. 
+
+        MindServer.js Notes here: Documentation\src\mindcraft\mindserver.js.txt
+
+    Auto_Open_UI: If auto_open_ui boolean is true, the default value is true, then an a timed-out check is performed to see whether the browser listener has been opened. The MindServer instance has a browser ui running off of the local port. If a listener has not been created, then the check creates the listener. The check times out after 3000 seconds.
+
+Exported async function createAgent: The function used to create the MindCraft Agent instances. 

@@ -1,0 +1,40 @@
+GEMINI.JS
+=========
+
+Description:
+Google Gemini AI integration. Implements API client for Gemini models (Pro, Ultra, Flash).
+
+Purpose:
+- Connects to Google AI Studio / Vertex AI
+- Implements Gemini API protocol
+- Handles multimodal features
+- Manages context windows
+- Supports function calling
+
+Gemini Features:
+- Multimodal capabilities (text, image, video)
+- Large context windows (up to 1M tokens)
+- Function calling
+- Fast inference
+- Free tier availability
+- Strong reasoning
+
+Configuration:
+- Google API key
+- Model selection (Gemini Pro, Ultra, Flash)
+- Safety settings
+- Generation parameters
+- Context window size
+
+Supported Models:
+- Gemini 1.0 Pro
+- Gemini 1.5 Pro
+- Gemini 1.5 Flash
+- Gemini Ultra
+- Future versions
+
+Related Files:
+- profiles/gemini.json
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

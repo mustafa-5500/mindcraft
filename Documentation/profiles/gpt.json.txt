@@ -1,0 +1,31 @@
+GPT.JSON
+========
+
+Description:
+Standard profile configuration for OpenAI GPT models. Default configuration for GPT-3.5, GPT-4, or other OpenAI models.
+
+Purpose:
+- Configures OpenAI GPT integration
+- Provides standard GPT settings
+- Defines default OpenAI parameters
+- General-purpose GPT configuration
+- Balanced performance settings
+
+Profile Settings:
+- GPT model selection (3.5-turbo, 4, 4-turbo)
+- Temperature and creativity parameters
+- Max tokens and response length
+- System prompts
+- Function calling settings
+
+Use Cases:
+- Standard OpenAI integration
+- General bot operations
+- Balanced cost and performance
+- Default configuration
+- Typical gameplay
+
+Related Files:
+- profiles/andy-4.json
+- src/models/gpt.js
+- keys.example.json (OpenAI API key)

@@ -1,0 +1,33 @@
+RUNNING_HUMAN_AI.MD
+===================
+
+Description:
+Documentation for running human-AI collaboration experiments. Explains setup and execution of mixed human-bot tasks.
+
+Purpose:
+- Documents human-AI experiments
+- Explains setup process
+- Provides usage instructions
+- Describes evaluation methods
+- Guides experiment execution
+
+Documentation Topics:
+- Setup requirements
+- Task configuration
+- Human participant instructions
+- Bot configuration
+- Execution steps
+- Data collection
+- Evaluation procedures
+
+Experiment Types:
+- Human-bot collaboration
+- Mixed team tasks
+- Comparative studies
+- Communication experiments
+
+Related Files:
+- tasks/human_ai_tasks.py
+- tasks/human_evaluation.js
+- tasks/construction_tasks/human_ai/
+- tasks/crafting_tasks/human_ai/

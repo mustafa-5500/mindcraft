@@ -1,0 +1,41 @@
+VLLM.JS
+=======
+
+Description:
+vLLM integration. Implements API client for vLLM-served models (local or remote).
+
+Purpose:
+- Connects to vLLM server
+- Implements vLLM API protocol
+- Manages self-hosted models
+- Optimizes for fast inference
+- Supports custom deployments
+
+vLLM Features:
+- High-throughput inference
+- Continuous batching
+- PagedAttention optimization
+- GPU acceleration
+- Self-hosted deployment
+- OpenAI-compatible API
+
+Configuration:
+- vLLM server URL
+- Model selection
+- Generation parameters
+- Sampling settings
+- Performance tuning
+
+Supported Models:
+- Any model compatible with vLLM
+- Llama, Mistral, Mixtral
+- Custom fine-tuned models
+- GGUF format models
+
+Deployment:
+Requires vLLM server running locally or remotely. Ideal for high-performance self-hosted inference.
+
+Related Files:
+- profiles/vllm.json
+- src/models/prompter.js
+- src/models/_model_map.js

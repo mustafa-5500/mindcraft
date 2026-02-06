@@ -1,0 +1,39 @@
+ANALYSE_RESULTS.PY
+==================
+
+Description:
+Python script for analyzing task execution results. Processes result data and generates performance reports.
+
+Purpose:
+- Analyzes task execution results
+- Generates performance metrics
+- Creates statistical reports
+- Compares experiments
+- Visualizes data
+
+Analysis Features:
+- Success rate calculation
+- Performance metrics
+- Time analysis
+- Error categorization
+- Comparative analysis
+- Statistical tests
+
+Output:
+- Performance reports
+- Graphs and visualizations
+- Statistical summaries
+- Comparison tables
+- Result files
+
+Use Cases:
+- Evaluating bot performance
+- Comparing AI models
+- Identifying issues
+- Research analysis
+- Optimization guidance
+
+Related Files:
+- tasks/evaluation_script.py
+- tasks/*.py (other analysis scripts)
+- Task result files (JSON)

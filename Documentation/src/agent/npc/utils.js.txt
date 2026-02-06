@@ -1,0 +1,33 @@
+UTILS.JS (npc/)
+===============
+
+Description:
+Utility functions for NPC agent system. Provides helper functions and common operations for NPC controllers.
+
+Purpose:
+- Provides NPC utility functions
+- Helper operations for goals
+- Common calculations
+- Data transformations
+- Validation utilities
+
+Utility Categories:
+- Goal helpers
+- Path finding utilities
+- Item management helpers
+- Position calculations
+- State checks
+- Data conversions
+
+Common Functions:
+- Distance calculations
+- Item availability checks
+- Goal validation
+- Resource estimation
+- Priority sorting
+
+Related Files:
+- src/agent/npc/controller.js
+- src/agent/npc/build_goal.js
+- src/agent/npc/item_goal.js
+- src/agent/npc/data.js

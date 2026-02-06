@@ -1,0 +1,30 @@
+PACKAGE.JSON
+============
+
+Description:
+Node.js package manifest file defining project metadata, dependencies, scripts, and configuration for the Mindcraft application.
+
+Purpose:
+- Defines project metadata (name, version, description)
+- Lists dependencies and devDependencies
+- Specifies npm scripts for common tasks
+- Configures package settings
+- Enables dependency management with npm/yarn
+
+Key Sections:
+- name, version, description: Project identification
+- dependencies: Runtime packages required
+- devDependencies: Development tools
+- scripts: Command shortcuts (start, test, lint)
+- engines: Node.js version requirements
+- type: Module system specification
+
+Common Scripts:
+- start: Launch the application
+- test: Run test suites
+- lint: Code quality checks
+
+Related Files:
+- package-lock.json
+- node_modules/ (installed dependencies)
+- main.js

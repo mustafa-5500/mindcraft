@@ -1,0 +1,35 @@
+HYPERBOLIC.JS
+=============
+
+Description:
+Hyperbolic AI integration. Implements API client for Hyperbolic's model hosting platform.
+
+Purpose:
+- Connects to Hyperbolic API
+- Implements Hyperbolic protocol
+- Manages hosted models
+- Handles authentication
+- Optimizes for performance
+
+Hyperbolic Features:
+- Multiple model support
+- Cost-effective inference
+- Fast response times
+- Easy model switching
+- Open model access
+
+Configuration:
+- Hyperbolic API key
+- Model selection
+- Endpoint configuration
+- Generation parameters
+
+Supported Models:
+- Models hosted on Hyperbolic platform
+- Open-source model variants
+- Community models
+
+Related Files:
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

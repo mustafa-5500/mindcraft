@@ -1,0 +1,41 @@
+WORLD.JS (library/)
+===================
+
+Description:
+Provides world interaction utilities and environment query functions. Handles block detection, entity finding, and world state analysis.
+
+Purpose:
+- Queries world state
+- Finds blocks and entities
+- Analyzes terrain
+- Provides spatial utilities
+- Handles world data
+
+World Functions:
+- Block finding (by type, proximity)
+- Entity detection (players, mobs)
+- Terrain analysis
+- Pathfinding helpers
+- Position utilities
+- Distance calculations
+
+Query Types:
+- Find nearest block of type
+- Get blocks in area
+- Find entities nearby
+- Check block at position
+- Analyze surroundings
+- Light level detection
+
+Use Cases:
+- Resource finding
+- Navigation planning
+- Danger detection
+- Building site selection
+- Environment awareness
+
+Related Files:
+- src/agent/library/full_state.js
+- src/agent/commands/queries.js
+- src/agent/agent.js
+- minecraft-data package

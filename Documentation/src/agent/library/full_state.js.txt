@@ -1,0 +1,40 @@
+FULL_STATE.JS (library/)
+========================
+
+Description:
+Provides comprehensive state information about the bot and its environment. Aggregates data from multiple sources for AI context.
+
+Purpose:
+- Aggregates full bot state
+- Compiles environment information
+- Provides comprehensive context
+- Formats state for AI consumption
+- Optimizes context window usage
+
+State Components:
+- Bot status (health, hunger, position)
+- Inventory state
+- Nearby entities and players
+- Surrounding blocks and terrain
+- Current goals and tasks
+- Time and weather
+- Equipment status
+
+State Generation:
+- Efficient data collection
+- Context prioritization
+- Token optimization
+- Relevance filtering
+- Structured formatting
+
+Use Cases:
+- AI model context
+- Decision-making input
+- Situation assessment
+- State snapshots
+- Debugging and monitoring
+
+Related Files:
+- src/agent/library/world.js
+- src/agent/commands/queries.js
+- src/agent/conversation.js

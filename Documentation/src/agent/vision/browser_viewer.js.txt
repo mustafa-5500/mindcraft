@@ -1,0 +1,38 @@
+BROWSER_VIEWER.JS (vision/)
+===========================
+
+Description:
+Implements browser-based viewer for bot vision. Displays the bot's visual perspective in a web browser.
+
+Purpose:
+- Displays bot's view in browser
+- Renders visual perspective
+- Enables visual monitoring
+- Provides image stream
+- Supports vision debugging
+
+Viewer Features:
+- Real-time view updates
+- Browser rendering
+- Image streaming
+- Camera control
+- Visual debugging tools
+
+Integration:
+- Connects to camera system
+- Streams frames to browser
+- Handles viewer requests
+- Manages connections
+- Optimizes performance
+
+Use Cases:
+- Visual monitoring
+- Debugging vision system
+- Demonstration
+- Research and analysis
+- Training data collection
+
+Related Files:
+- src/agent/vision/camera.js
+- src/agent/vision/vision_interpreter.js
+- src/mindcraft/public/ (web interface)

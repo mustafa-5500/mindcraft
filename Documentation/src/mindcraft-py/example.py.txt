@@ -1,0 +1,31 @@
+EXAMPLE.PY (mindcraft-py/)
+==========================
+
+Description:
+Example Python script demonstrating how to use the Mindcraft Python library. Shows common usage patterns and API calls.
+
+Purpose:
+- Demonstrates Python API usage
+- Provides code examples
+- Shows integration patterns
+- Guides Python users
+- Illustrates best practices
+
+Example Features:
+- Bot initialization
+- Command execution
+- Event handling
+- Configuration
+- Common operations
+
+Use Cases:
+- Learning Python API
+- Quick start reference
+- Integration templates
+- Testing setup
+- API exploration
+
+Related Files:
+- src/mindcraft-py/mindcraft.py
+- src/mindcraft-py/init-mindcraft.js
+- requirements.txt

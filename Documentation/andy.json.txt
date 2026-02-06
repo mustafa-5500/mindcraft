@@ -1,0 +1,16 @@
+ANDY.JSON
+==========
+
+Description:
+Configuration file for the "Andy" bot profile. This JSON file contains specific settings and parameters that define Andy's behavior, model preferences, and operational characteristics within the Mindcraft system.
+
+Purpose:
+- Defines Andy bot's personality and interaction style
+- Specifies the AI model and API settings to use
+- Configures game-specific behaviors and capabilities
+- Sets conversation and memory parameters
+
+Related Files:
+- profiles/andy-4.json
+- profiles/andy-4-reasoning.json
+- settings.js (global settings)

@@ -1,0 +1,30 @@
+CLAUDE_THINKER.JSON
+===================
+
+Description:
+Profile configuration for Claude with enhanced thinking and reasoning capabilities. Optimized for thoughtful, analytical responses.
+
+Purpose:
+- Configures Claude model with thinking emphasis
+- Enables extended reasoning mode
+- Optimizes for analytical tasks
+- Balances thoughtfulness with response time
+- Encourages detailed problem analysis
+
+Profile Settings:
+- Claude model variant (Opus, Sonnet, etc.)
+- Thinking and reasoning parameters
+- Extended context settings
+- Response depth configuration
+- System prompts for analytical behavior
+
+Use Cases:
+- Complex analysis tasks
+- Strategic planning
+- Detailed explanations
+- Problem decomposition
+- Thoughtful decision-making
+
+Related Files:
+- profiles/claude.json
+- src/models/claude.js

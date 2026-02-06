@@ -1,0 +1,31 @@
+MCSERVER.JS
+===========
+
+Description:
+Implements Minecraft server management and coordination for the Mindcraft system. Manages server connections and multi-bot coordination.
+
+Purpose:
+- Manages Minecraft server connections
+- Coordinates multiple bots
+- Handles server state
+- Manages server commands
+- Provides server utilities
+
+Server Management:
+- Server connection management
+- Multi-bot coordination
+- Server command execution
+- Event broadcasting
+- State synchronization
+
+Features:
+- Server discovery
+- Connection pooling
+- Bot registration
+- Event routing
+- Command dispatch
+
+Related Files:
+- src/mindcraft/mindserver.js
+- src/mindcraft/mindcraft.js
+- src/agent/connection_handler.js

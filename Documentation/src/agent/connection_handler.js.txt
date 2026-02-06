@@ -1,0 +1,33 @@
+CONNECTION_HANDLER.JS
+=====================
+
+Description:
+Manages Minecraft server connection, reconnection, and connection-related events. Handles network stability and connection lifecycle.
+
+Purpose:
+- Manages server connection and disconnection
+- Handles automatic reconnection
+- Manages connection errors and timeouts
+- Monitors connection health
+- Coordinates connection events
+- Handles authentication
+
+Connection Features:
+- Initial connection setup
+- Auto-reconnect on disconnect
+- Connection timeout handling
+- Error recovery
+- Connection state monitoring
+- Server version compatibility
+
+Error Handling:
+- Network errors
+- Authentication failures
+- Timeout management
+- Graceful disconnection
+- Connection retry logic
+
+Related Files:
+- src/agent/agent.js
+- settings.js (connection settings)
+- src/process/init_agent.js

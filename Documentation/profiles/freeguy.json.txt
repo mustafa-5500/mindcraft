@@ -1,0 +1,31 @@
+FREEGUY.JSON
+============
+
+Description:
+Custom profile configuration named "Freeguy". May represent a specific bot personality or behavior configuration.
+
+Purpose:
+- Defines unique bot personality
+- Custom behavior settings
+- Specific model configuration
+- Personalized interaction style
+- Custom prompt engineering
+
+Profile Settings:
+- Model selection
+- Personality traits
+- Behavioral parameters
+- Conversation style
+- Task preferences
+- Custom system prompts
+
+Use Cases:
+- Specific gameplay style
+- Custom bot behavior
+- Unique interaction patterns
+- Experimental configurations
+- Personalized experience
+
+Related Files:
+- Other profile configurations
+- src/agent/conversation.js

@@ -1,0 +1,42 @@
+CRAFTING_TASKS FOLDER
+=====================
+
+Description:
+Contains crafting task definitions for evaluating bot item crafting capabilities and multi-agent coordination.
+
+Contents Overview:
+- Crafting task definitions (JSON files)
+- Training task sets
+- Test task sets for various agent counts
+- Human-AI collaboration tasks
+- Filtered task collections
+
+Key Files:
+- filtered_train_tasks.json: Curated training tasks for crafting
+
+Subdirectories:
+- test_tasks/: Test task sets organized by agent count
+  - filtered_tasks_3_agents.json: Tasks for 3-agent teams
+  - filtered_tasks_5_agents.json: Tasks for 5-agent teams
+  
+- human_ai/: Human-AI collaboration crafting tasks
+  - 1_agent_1_human_copy.json: Tasks for 1 bot + 1 human player
+
+Task Categories:
+- Single-agent crafting
+- Multi-agent crafting (3, 5 agents)
+- Human-AI collaboration
+- Training tasks
+- Test/evaluation tasks
+
+Agent Counts:
+- 1 agent (individual tasks)
+- 3 agents (small team coordination)
+- 5 agents (large team coordination)
+- Mixed human-AI teams
+
+Related Files:
+- tasks/multiagent_crafting_tasks.json
+- profiles/tasks/crafting_profile.json
+- tasks/analyze_crafting_tasks.py
+- src/agent/tasks/ (task implementation)

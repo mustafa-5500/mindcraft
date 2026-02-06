@@ -1,0 +1,35 @@
+NOVITA.JS
+=========
+
+Description:
+Novita AI integration. Implements API client for Novita's AI platform.
+
+Purpose:
+- Connects to Novita API
+- Implements Novita protocol
+- Handles authentication
+- Manages model access
+- Optimizes for features
+
+Novita Features:
+- Multiple AI models
+- Image generation capabilities
+- Text generation
+- API accessibility
+- Cost-effective options
+
+Configuration:
+- Novita API key
+- Service selection
+- Model parameters
+- Generation settings
+
+Supported Services:
+- Text generation models
+- Image generation (Stable Diffusion, etc.)
+- Other AI services
+
+Related Files:
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

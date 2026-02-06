@@ -1,0 +1,25 @@
+TASKS.DOCKERFILE
+================
+
+Description:
+Specialized Dockerfile for running task-based experiments and evaluations. Optimized for batch processing and automated task execution.
+
+Purpose:
+- Creates container for task execution
+- Configures environment for experiments
+- Sets up Python and Node.js for task scripts
+- Enables automated task running
+- Supports batch processing and data collection
+
+Use Cases:
+- Running evaluation scripts
+- Executing task experiments
+- Automated testing
+- Data collection pipelines
+- Performance benchmarking
+
+Related Files:
+- docker-compose.yml
+- Dockerfile (main application)
+- tasks/*.py (task scripts)
+- tasks/*.json (task definitions)

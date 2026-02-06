@@ -1,0 +1,36 @@
+MCDATA.JS (utils/)
+==================
+
+Description:
+Minecraft data utilities. Provides access to Minecraft game data (blocks, items, entities, recipes).
+
+Purpose:
+- Accesses Minecraft data
+- Provides game information
+- Looks up items and blocks
+- Retrieves recipes
+- Validates game objects
+
+Data Access:
+- Block information
+- Item properties
+- Entity data
+- Recipe lookups
+- Biome information
+- Version-specific data
+
+Utility Functions:
+- Find items by name
+- Block property lookup
+- Recipe queries
+- ID to name conversion
+- Data validation
+
+Data Source:
+Uses minecraft-data npm package for comprehensive game data.
+
+Related Files:
+- src/agent/library/world.js
+- src/agent/library/skills.js
+- src/agent/commands/queries.js
+- minecraft-data package (dependency)

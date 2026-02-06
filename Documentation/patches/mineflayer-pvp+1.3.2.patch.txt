@@ -1,0 +1,30 @@
+MINEFLAYER-PVP+1.3.2.PATCH
+==========================
+
+Description:
+Patch file for the mineflayer-pvp npm package (version 1.3.2). Contains modifications to the PvP (Player vs Player) combat plugin for Mineflayer.
+
+Purpose:
+- Enhances combat mechanics
+- Fixes combat-related bugs
+- Improves attack timing and targeting
+- Adds custom combat behaviors
+- Ensures compatibility with bot AI
+
+Combat Improvements:
+- Attack timing optimization
+- Target selection enhancements
+- Weapon switching logic
+- Critical hit handling
+- Combat state management
+
+Patch Application:
+Applied automatically during package installation via patch-package.
+
+Related Files:
+- package.json (mineflayer-pvp dependency)
+- src/agent/agent.js (combat integration)
+- Other mineflayer patches
+
+Note:
+PvP capabilities enable the bot to engage in combat when needed.

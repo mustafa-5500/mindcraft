@@ -1,0 +1,30 @@
+MISTRAL.JSON
+============
+
+Description:
+Profile configuration for Mistral AI models. Configures bot to use Mistral 7B, Mixtral, or other Mistral variants.
+
+Purpose:
+- Configures Mistral model integration
+- Sets Mistral API parameters
+- Defines Mistral-specific settings
+- Manages Mistral authentication
+- Optimizes for Mistral capabilities
+
+Profile Settings:
+- Mistral model selection (7B, Mixtral, etc.)
+- API endpoint configuration
+- Generation parameters
+- Context handling
+- Response formatting
+
+Use Cases:
+- Mistral AI users
+- European model preference
+- Open-weight models
+- Cost-effective solutions
+- Performance optimization
+
+Related Files:
+- src/models/mistral.js
+- keys.example.json (Mistral API key)

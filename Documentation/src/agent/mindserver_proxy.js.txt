@@ -1,0 +1,33 @@
+MINDSERVER_PROXY.JS
+===================
+
+Description:
+Proxy interface for connecting to Mindserver. Enables remote control and monitoring of the bot through the Mindserver web interface.
+
+Purpose:
+- Connects bot to Mindserver
+- Proxies commands and events
+- Enables web interface control
+- Provides real-time monitoring
+- Handles remote communication
+- Synchronizes bot state
+
+Mindserver Features:
+- Remote bot control
+- Web-based interface
+- Real-time status updates
+- Command execution
+- Event streaming
+- Multi-bot management
+
+Communication:
+- WebSocket connection
+- Event synchronization
+- Command proxying
+- State updates
+- Error reporting
+
+Related Files:
+- src/mindcraft/mindserver.js
+- src/mindcraft/mcserver.js
+- src/agent/agent.js

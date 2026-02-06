@@ -1,0 +1,48 @@
+TASKS.JS (tasks/)
+=================
+
+Description:
+Main task system implementation. Defines task framework, execution engine, and task management for bot evaluation.
+
+Purpose:
+- Implements task execution framework
+- Manages task lifecycle
+- Coordinates task types
+- Tracks task performance
+- Provides task API
+
+Task Framework:
+- Task definition structure
+- Execution engine
+- Progress tracking
+- Success/failure detection
+- Performance measurement
+- Result reporting
+
+Task Categories:
+- Construction tasks
+- Cooking tasks
+- Crafting tasks
+- General tasks
+- Custom tasks
+
+Task Management:
+- Load tasks from files
+- Execute task sequence
+- Monitor progress
+- Collect metrics
+- Generate reports
+- Handle errors
+
+Use Cases:
+- Bot evaluation
+- Performance testing
+- Capability assessment
+- Automated experiments
+- Benchmarking
+
+Related Files:
+- src/agent/tasks/construction_tasks.js
+- src/agent/tasks/cooking_tasks.js
+- tasks/*.json (task definitions)
+- tasks/*.py (evaluation scripts)

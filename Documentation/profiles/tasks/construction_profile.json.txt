@@ -1,0 +1,32 @@
+CONSTRUCTION_PROFILE.JSON
+=========================
+
+Description:
+Task-specific profile optimized for construction and building tasks. Configures bot behavior for efficient building projects.
+
+Purpose:
+- Optimizes for construction tasks
+- Configures building-specific behaviors
+- Manages material gathering for builds
+- Enhances spatial planning
+- Improves building efficiency
+
+Construction Features:
+- Building pattern recognition
+- Material management for construction
+- Scaffolding and placement logic
+- Blueprint following capabilities
+- Multi-block structure building
+- Measurement and alignment
+
+Use Cases:
+- Large building projects
+- Structured constructions
+- Pattern-based building
+- Construction task experiments
+- Building evaluations
+
+Related Files:
+- profiles/defaults/creative.json
+- tasks/construction_tasks/
+- tasks/analyze_construction_tasks.py

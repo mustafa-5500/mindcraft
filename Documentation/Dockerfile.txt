@@ -1,0 +1,25 @@
+DOCKERFILE
+==========
+
+Description:
+Docker container definition for the main Mindcraft application. Specifies the base image, dependencies, build steps, and runtime configuration for containerized deployment.
+
+Purpose:
+- Defines the container image build process
+- Installs Node.js dependencies and Python packages
+- Sets up the application environment
+- Configures entry points and runtime commands
+- Ensures consistent deployment across environments
+
+Build Process:
+- Base image selection
+- Dependency installation (npm, pip)
+- Application file copying
+- Environment setup
+- Port exposure
+
+Related Files:
+- docker-compose.yml
+- Tasks.Dockerfile
+- package.json
+- requirements.txt

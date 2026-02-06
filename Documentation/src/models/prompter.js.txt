@@ -1,0 +1,48 @@
+PROMPTER.JS
+===========
+
+Description:
+Core prompting system that coordinates with AI models. Manages prompt construction, function calling, and response handling.
+
+Purpose:
+- Constructs prompts for AI models
+- Manages function/tool calling
+- Handles model-specific formatting
+- Coordinates model interactions
+- Processes AI responses
+
+Prompting Features:
+- Dynamic prompt construction
+- Context injection
+- System prompt management
+- Function definition formatting
+- Response parsing
+- Multi-turn conversations
+
+Prompt Components:
+- System prompts (behavior definition)
+- Context (bot state, memory)
+- Conversation history
+- Available functions/tools
+- User messages
+- Examples
+
+Function Calling:
+- Function schema generation
+- Tool definitions
+- Function execution coordination
+- Result formatting
+- Error handling
+
+Model Coordination:
+- Model-specific formatting
+- API request construction
+- Response parsing
+- Error handling
+- Retry logic
+
+Related Files:
+- src/agent/conversation.js
+- src/agent/commands/ (function definitions)
+- All model implementation files
+- src/models/_model_map.js

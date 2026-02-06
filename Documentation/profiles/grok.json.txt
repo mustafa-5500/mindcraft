@@ -1,0 +1,30 @@
+GROK.JSON
+=========
+
+Description:
+Profile configuration for xAI's Grok model. Configures bot to use Grok AI language model.
+
+Purpose:
+- Configures Grok model integration
+- Sets xAI API parameters
+- Defines Grok-specific settings
+- Manages xAI authentication
+- Optimizes for Grok features
+
+Profile Settings:
+- Grok model selection
+- API endpoint and version
+- Generation parameters
+- Response style settings
+- Rate limiting configuration
+
+Use Cases:
+- Grok/xAI users
+- Alternative model provider
+- Specific Grok capabilities
+- Real-time information needs
+- Performance requirements
+
+Related Files:
+- src/models/grok.js
+- keys.example.json (xAI API key)

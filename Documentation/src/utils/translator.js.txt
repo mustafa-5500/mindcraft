@@ -1,0 +1,38 @@
+TRANSLATOR.JS (utils/)
+======================
+
+Description:
+Language translation utilities. Provides translation capabilities for multi-language support.
+
+Purpose:
+- Translates messages
+- Supports multiple languages
+- Manages language settings
+- Handles locale preferences
+- Provides internationalization
+
+Translation Features:
+- Message translation
+- Language detection
+- Locale management
+- Translation caching
+- Fallback handling
+
+Supported Languages:
+- English
+- Spanish
+- French
+- German
+- Chinese
+- Other languages (configurable)
+
+Use Cases:
+- Multi-language bot communication
+- International servers
+- Localized responses
+- Cross-language interaction
+
+Related Files:
+- src/agent/speak.js
+- src/agent/conversation.js
+- Language resource files

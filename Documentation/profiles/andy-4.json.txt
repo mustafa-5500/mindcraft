@@ -1,0 +1,31 @@
+ANDY-4.JSON
+===========
+
+Description:
+Standard GPT-4 profile configuration for Andy bot. Balanced configuration for general-purpose bot behavior using GPT-4 model.
+
+Purpose:
+- Configures Andy bot with GPT-4 model
+- Provides balanced performance settings
+- Defines standard behavior parameters
+- Sets conversation and memory defaults
+- General-purpose bot configuration
+
+Profile Settings:
+- Model: GPT-4
+- Temperature and generation parameters
+- Conversation settings
+- Memory bank configuration
+- Action and command preferences
+- Personality traits
+
+Use Cases:
+- General gameplay and interaction
+- Balanced performance and capability
+- Standard bot operations
+- Everyday tasks and commands
+
+Related Files:
+- profiles/andy-4-reasoning.json
+- andy.json (root config)
+- src/models/gpt.js

@@ -1,0 +1,39 @@
+LARGE_HOUSE.JSON (npc/construction/)
+=====================================
+
+Description:
+Blueprint definition for a large house construction. Defines detailed block placement for a substantial building project.
+
+Purpose:
+- Defines large house blueprint
+- Specifies complex structure
+- Multi-room design
+- Advanced construction pattern
+- Comprehensive building template
+
+Blueprint Contents:
+- Detailed block positions
+- Multiple rooms and floors
+- Material specifications
+- Construction phases
+- Decoration elements
+
+Structure Features:
+- Multiple rooms
+- Two or more floors
+- Windows and doors
+- Roof structure
+- Interior details
+- Larger footprint
+
+Use Cases:
+- Advanced building projects
+- Permanent structures
+- Multi-room buildings
+- Construction testing
+- Showcase builds
+
+Related Files:
+- src/agent/npc/build_goal.js
+- Other construction blueprints
+- profiles/tasks/construction_profile.json

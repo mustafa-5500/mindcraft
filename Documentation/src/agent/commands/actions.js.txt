@@ -1,0 +1,34 @@
+ACTIONS.JS (commands/)
+======================
+
+Description:
+Defines action command handlers that the AI can invoke through natural language. Maps AI function calls to executable bot actions.
+
+Purpose:
+- Defines available action commands
+- Maps function calls to actions
+- Validates action parameters
+- Executes requested actions
+- Returns action results to AI
+- Provides action documentation
+
+Action Categories:
+- Movement (go to, follow, stop)
+- Block interaction (mine, place, break)
+- Inventory (equip, use item, drop)
+- Crafting (craft item, smelt)
+- Combat (attack, defend)
+- Communication (say, whisper)
+
+Action Schema:
+- Command name and description
+- Parameter definitions
+- Return value specifications
+- Usage examples
+- Constraints and limits
+
+Related Files:
+- src/agent/commands/index.js
+- src/agent/commands/queries.js
+- src/agent/action_manager.js
+- src/agent/library/skills.js

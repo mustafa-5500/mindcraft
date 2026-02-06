@@ -1,0 +1,30 @@
+ASSISTANT.JSON
+==============
+
+Description:
+Assistant mode profile configuration. Optimizes bot behavior for helpful, cooperative gameplay as an assistant to the player.
+
+Purpose:
+- Configures helpful assistant behavior
+- Emphasizes cooperation and support
+- Optimizes for following instructions
+- Prioritizes player assistance
+- Balances autonomy with responsiveness
+
+Assistant Characteristics:
+- Helpful and cooperative personality
+- Quick response to player requests
+- Task-focused behavior
+- Clear communication
+- Minimal autonomous actions without instruction
+
+Use Cases:
+- Helper bot for players
+- Cooperative gameplay
+- Tutorial and guidance
+- Task execution
+- Resource gathering assistance
+
+Related Files:
+- profiles/defaults/_default.json
+- Other gameplay mode profiles

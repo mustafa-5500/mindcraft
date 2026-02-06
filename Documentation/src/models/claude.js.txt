@@ -1,0 +1,40 @@
+CLAUDE.JS
+=========
+
+Description:
+Anthropic Claude AI integration. Implements API client for Claude models (Opus, Sonnet, Haiku).
+
+Purpose:
+- Connects to Anthropic API
+- Implements Claude protocol
+- Handles Claude-specific features
+- Manages context windows
+- Supports thinking mode
+
+Claude Features:
+- Large context windows (100K-200K tokens)
+- Strong reasoning capabilities
+- Function calling
+- Vision support (multimodal)
+- Thinking/reasoning mode
+- Constitutional AI
+
+Configuration:
+- Anthropic API key
+- Model selection (Opus, Sonnet, Haiku)
+- Temperature and generation settings
+- System prompts
+- Beta features
+
+Supported Models:
+- Claude 3 Opus
+- Claude 3 Sonnet
+- Claude 3 Haiku
+- Claude 3.5 Sonnet
+- Future Claude versions
+
+Related Files:
+- profiles/claude.json
+- profiles/claude_thinker.json
+- keys.example.json
+- src/models/prompter.js

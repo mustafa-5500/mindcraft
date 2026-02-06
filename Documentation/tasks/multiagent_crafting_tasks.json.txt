@@ -1,0 +1,38 @@
+MULTIAGENT_CRAFTING_TASKS.JSON
+==============================
+
+Description:
+Task definitions for multi-agent crafting scenarios. Contains tasks requiring multiple bots to collaborate on crafting.
+
+Purpose:
+- Defines multi-agent crafting tasks
+- Specifies collaboration requirements
+- Tests multi-bot coordination
+- Evaluates teamwork
+- Measures efficiency
+
+Multi-Agent Features:
+- Collaborative crafting
+- Resource sharing
+- Task distribution
+- Coordination requirements
+- Communication needs
+
+Task Structure:
+- Multiple agents specified
+- Shared goals
+- Individual roles
+- Collaboration requirements
+- Success criteria
+
+Use Cases:
+- Multi-agent research
+- Collaboration testing
+- Efficiency evaluation
+- Coordination assessment
+- Team performance
+
+Related Files:
+- tasks/crafting_tasks/
+- minecollab.md
+- src/agent/npc/

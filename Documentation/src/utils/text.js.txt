@@ -1,0 +1,33 @@
+TEXT.JS (utils/)
+================
+
+Description:
+Text processing and formatting utilities. Provides string manipulation, formatting, and text analysis functions.
+
+Purpose:
+- Text processing
+- String formatting
+- Message parsing
+- Text validation
+- Format conversion
+
+Text Functions:
+- String manipulation
+- Text cleaning and sanitization
+- Chat message formatting
+- Color code handling
+- Text wrapping
+- Template processing
+
+Use Cases:
+- Chat message formatting
+- Response processing
+- Command parsing
+- Text validation
+- Display formatting
+- Log messages
+
+Related Files:
+- src/agent/speak.js
+- src/agent/conversation.js
+- src/agent/commands/

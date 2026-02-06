@@ -1,0 +1,29 @@
+VLLM.JSON
+=========
+
+Description:
+Profile configuration for vLLM (fast LLM inference engine). Configures bot to use models deployed via vLLM server.
+
+Purpose:
+- Configures vLLM integration
+- Sets local/self-hosted inference parameters
+- Defines vLLM server settings
+- Optimizes for fast inference
+- Manages custom deployments
+
+Profile Settings:
+- vLLM server endpoint
+- Model selection
+- Inference parameters
+- Batching configuration
+- Performance tuning
+
+Use Cases:
+- Self-hosted models
+- High-performance inference
+- Local deployment
+- Custom model serving
+- Cost optimization
+
+Related Files:
+- src/models/vllm.js

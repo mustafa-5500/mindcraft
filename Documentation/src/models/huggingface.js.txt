@@ -1,0 +1,36 @@
+HUGGINGFACE.JS
+==============
+
+Description:
+HuggingFace Inference API integration. Connects to HuggingFace's hosted model inference service.
+
+Purpose:
+- Connects to HuggingFace Inference API
+- Implements HF API protocol
+- Accesses hosted models
+- Manages model selection
+- Handles authentication
+
+HuggingFace Features:
+- Access to thousands of models
+- Community models
+- Custom fine-tuned models
+- Free tier available
+- Enterprise options
+
+Configuration:
+- HuggingFace API token
+- Model repository ID
+- Inference parameters
+- Endpoint selection
+
+Supported Models:
+- Any model on HuggingFace Hub with inference API
+- Llama, Mistral, Falcon, etc.
+- Custom fine-tuned models
+- Community models
+
+Related Files:
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

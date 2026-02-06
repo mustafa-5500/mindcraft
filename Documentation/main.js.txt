@@ -1,0 +1,56 @@
+MAIN.JS
+=======
+
+Description:
+Main entry point for the Mindcraft application. Initializes the system, parses command-line arguments, and launches the bot with specified configuration.
+
+Purpose:
+- Serves as the application entry point
+- Processes command-line arguments
+- Loads configuration files
+- Initializes the bot agent
+- Handles startup errors and logging
+- Coordinates overall application flow
+
+Key Responsibilities:
+- Argument parsing (profile, server, settings)
+- Configuration loading and validation
+- Bot initialization and connection
+- Error handling and graceful shutdown
+- Logging setup
+
+Usage:
+node main.js [options]
+
+Related Files:
+- settings.js
+- src/agent/agent.js
+- src/process/init_agent.js
+- package.json (scripts section)
+
+In-Depth Overview
+=================
+
+parseArguements: The function to parse the server starting arguements. Does not take any inputs. The server arguements are:
+    profiles: The list of agent profile paths, it is an array.
+    task_path: A string path pointing towards the path that is to be executed
+    task_id: A string representing the task id, of the task to be executed.
+
+    TODO: Learn more about the javascript yarg functions, so we thoroughly know what is going on. Also figure out how we can have an offline version of the javascript documentation, so that we can look through it and understand what is going on, without having to rely on the internet.
+
+Main.js Body: The entry point of the server, what code is initiated when the server starts, the rest of the project will eventually be called through this file.
+
+    Creates a constant arg variable using the parseArguements function. Then uses if statements for each of the 3 arguements, checking whether they were given, and if they were given then setting them in the settings object. The settings object is imported from setting.js.
+    For the task path arguement, the file with the task is a JSON file, and is parsed. However, only if a task_id arguement is given, then the parsed task from the task file is stored in the settings.task object. Specifically the task id from the task object. This shows that the task object parsed from the JSON will be an array, with the keys being the task id.
+
+    Overriding environment variables; environment variables from the process object are checked for existence, then set to their corresponding object in the settings. Overriding the environment variables in the settings.
+
+        TODO: learn where the process object comes from, and learn more about each environment variable.
+    
+    Initialize the Mindcraft object, the Mindcraft object is imported from the source Mindcraft.js file. The initialization function is given arguements, true, mindserver_port, auto_open_ui.
+
+        Mindcraft.js Notes here: Documentation\src\mindcraft\mindcraft.js.txt
+
+    Agent Initialization: A for loop going through each profile object saved in the settings.profile. The corresponding JSON file for the profile is parsed. The Mindcraft.createAgent function is used to create the agent corresponding to the profile, the createAgent function is given the settings object as an arguement.
+
+        Mindcraft.js Notes here: Documentation\src\mindcraft\mindcraft.js.txt

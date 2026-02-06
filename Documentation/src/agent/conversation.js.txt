@@ -1,0 +1,36 @@
+CONVERSATION.JS
+===============
+
+Description:
+Manages bot conversation, AI model interaction, and natural language processing. Handles chat messages, context, and response generation.
+
+Purpose:
+- Manages conversation flow and context
+- Interfaces with AI language models
+- Processes incoming chat messages
+- Generates responses
+- Maintains conversation history
+- Manages prompts and system messages
+
+Conversation Features:
+- Message queue and processing
+- Context window management
+- AI model integration
+- Response generation
+- Multi-turn conversations
+- System prompt injection
+- Conversation history pruning
+
+AI Model Integration:
+- Model selection and configuration
+- API request management
+- Token counting and limits
+- Error handling and retries
+- Response parsing
+
+Related Files:
+- src/agent/agent.js
+- src/agent/history.js
+- src/agent/memory_bank.js
+- src/models/ (model implementations)
+- src/models/prompter.js

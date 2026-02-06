@@ -1,0 +1,38 @@
+SETTINGS_SPEC.JSON (public/)
+============================
+
+Description:
+JSON specification for web interface settings. Defines available settings, their types, and constraints for the UI.
+
+Purpose:
+- Defines settings schema
+- Provides UI metadata
+- Specifies validation rules
+- Documents settings
+- Guides form generation
+
+Settings Schema:
+- Setting names and types
+- Value constraints
+- Default values
+- Descriptions
+- UI hints (dropdowns, ranges, etc.)
+
+Setting Categories:
+- Model configuration
+- Behavior settings
+- Connection parameters
+- Memory settings
+- Performance options
+
+UI Generation:
+- Form field types
+- Validation rules
+- Help text
+- Grouping information
+- Conditional fields
+
+Related Files:
+- src/mindcraft/public/index.html
+- src/agent/settings.js
+- settings.js

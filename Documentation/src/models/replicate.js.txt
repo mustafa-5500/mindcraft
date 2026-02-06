@@ -1,0 +1,44 @@
+REPLICATE.JS
+============
+
+Description:
+Replicate integration. Implements API client for Replicate's model hosting platform.
+
+Purpose:
+- Connects to Replicate API
+- Implements Replicate protocol
+- Manages hosted model access
+- Handles predictions
+- Supports various model types
+
+Replicate Features:
+- Access to thousands of models
+- Community models
+- Custom model hosting
+- Pay-per-use pricing
+- Image, text, audio, video models
+
+Configuration:
+- Replicate API token
+- Model selection (user/model:version)
+- Input parameters
+- Webhook settings
+
+Supported Models:
+- Llama variants
+- Stable Diffusion
+- Code generation models
+- Audio models
+- Video models
+- Custom uploaded models
+
+Use Cases:
+- Hosted open-source models
+- Custom model deployment
+- Experimentation
+- Multi-modal tasks
+
+Related Files:
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

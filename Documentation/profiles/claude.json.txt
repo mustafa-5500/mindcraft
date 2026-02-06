@@ -1,0 +1,31 @@
+CLAUDE.JSON
+===========
+
+Description:
+Standard profile configuration for Anthropic's Claude AI model. Balanced settings for general-purpose Claude usage.
+
+Purpose:
+- Configures Claude model integration
+- Provides balanced Claude settings
+- Defines standard behavior parameters
+- Sets conversation preferences
+- General Claude bot configuration
+
+Profile Settings:
+- Claude model selection (Opus, Sonnet, Haiku)
+- Temperature and generation settings
+- Context window configuration
+- System prompts
+- Response formatting
+
+Use Cases:
+- General bot interactions
+- Balanced performance
+- Standard gameplay
+- Conversational tasks
+- Everyday commands
+
+Related Files:
+- profiles/claude_thinker.json
+- src/models/claude.js
+- keys.example.json (Anthropic API key)

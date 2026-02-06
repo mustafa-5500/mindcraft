@@ -1,0 +1,40 @@
+CAMERA.JS (vision/)
+===================
+
+Description:
+Implements camera system for capturing the bot's visual perspective. Captures screenshots and manages image data.
+
+Purpose:
+- Captures bot's visual view
+- Manages camera system
+- Generates screenshots
+- Handles image data
+- Provides vision input
+
+Camera Features:
+- Screenshot capture
+- View angle control
+- Image resolution settings
+- Frame rate management
+- Image processing
+- Data encoding
+
+Technical Details:
+- Integration with prismarine-viewer
+- Image format handling
+- Memory management
+- Performance optimization
+- Error handling
+
+Use Cases:
+- Vision-based AI input
+- Visual debugging
+- Multimodal AI models
+- Image analysis
+- Training data
+
+Related Files:
+- src/agent/vision/vision_interpreter.js
+- src/agent/vision/browser_viewer.js
+- src/agent/agent.js
+- prismarine-viewer package

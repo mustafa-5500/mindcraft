@@ -1,0 +1,41 @@
+MEMORY_BANK.JS
+==============
+
+Description:
+Implements persistent memory system for the bot. Stores and retrieves important information, facts, and learned knowledge.
+
+Purpose:
+- Provides persistent memory storage
+- Stores important facts and information
+- Enables knowledge recall
+- Manages memory embeddings
+- Implements semantic search
+- Handles memory persistence
+
+Memory Features:
+- Fact storage and retrieval
+- Semantic similarity search
+- Memory embeddings (vector storage)
+- Long-term knowledge retention
+- Memory importance scoring
+- Automatic memory consolidation
+
+Memory Types:
+- Explicit facts (player names, locations, etc.)
+- Event memories
+- Task-related information
+- World knowledge
+- Relationship information
+
+Operations:
+- Store new memories
+- Recall relevant memories
+- Update existing memories
+- Forget/prune old memories
+- Semantic search
+
+Related Files:
+- src/agent/conversation.js
+- src/agent/history.js
+- src/agent/agent.js
+- Memory storage files (JSON/database)

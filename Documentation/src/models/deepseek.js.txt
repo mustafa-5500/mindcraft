@@ -1,0 +1,37 @@
+DEEPSEEK.JS
+===========
+
+Description:
+DeepSeek AI integration. Implements API client for DeepSeek language models.
+
+Purpose:
+- Connects to DeepSeek API
+- Implements DeepSeek protocol
+- Handles authentication
+- Manages DeepSeek features
+- Optimizes for performance
+
+DeepSeek Features:
+- Cost-effective inference
+- Strong coding capabilities
+- Large context support
+- Competitive performance
+- Multiple model variants
+
+Configuration:
+- DeepSeek API key
+- API endpoint
+- Model selection
+- Generation parameters
+- Context settings
+
+Supported Models:
+- DeepSeek Coder
+- DeepSeek Chat
+- Other DeepSeek variants
+
+Related Files:
+- profiles/deepseek.json
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

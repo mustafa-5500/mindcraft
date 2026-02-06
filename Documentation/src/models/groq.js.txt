@@ -1,0 +1,36 @@
+GROQ.JS
+=======
+
+Description:
+Groq integration. Implements API client for Groq's ultra-fast LPU inference platform.
+
+Purpose:
+- Connects to Groq API
+- Implements Groq protocol
+- Leverages ultra-fast inference
+- Manages LPU optimization
+- Handles model routing
+
+Groq Features:
+- Ultra-fast inference (LPU technology)
+- Multiple open models
+- Free tier availability
+- Extremely low latency
+- High throughput
+
+Configuration:
+- Groq API key
+- Model selection
+- Generation parameters
+- Speed/quality tradeoffs
+
+Supported Models:
+- Llama variants
+- Mixtral models
+- Gemma models
+- Other open-source models on Groq
+
+Related Files:
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

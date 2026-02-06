@@ -1,0 +1,43 @@
+SKILLS.JS (library/)
+====================
+
+Description:
+Implements core bot skills and abilities. Provides reusable functions for common tasks and complex actions.
+
+Purpose:
+- Implements reusable skills
+- Provides high-level action functions
+- Abstracts complex behaviors
+- Encapsulates common patterns
+- Enables skill composition
+
+Core Skills:
+- Navigation and pathfinding
+- Block placement patterns
+- Item collection and sorting
+- Crafting sequences
+- Combat maneuvers
+- Building structures
+
+Skill Features:
+- Error handling
+- State validation
+- Progress tracking
+- Interruption handling
+- Resource management
+- Performance optimization
+
+Skill Types:
+- Atomic skills (basic actions)
+- Composite skills (multi-step)
+- Learned skills (dynamically created)
+- Template skills (parameterized)
+
+Usage:
+Skills are called by action manager or AI-generated code to accomplish complex tasks.
+
+Related Files:
+- src/agent/library/skill_library.js
+- src/agent/action_manager.js
+- src/agent/commands/actions.js
+- src/agent/coder.js

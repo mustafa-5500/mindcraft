@@ -1,0 +1,41 @@
+INIT_AGENT.JS
+=============
+
+Description:
+Initializes and configures the bot agent. Handles setup, configuration loading, and agent creation.
+
+Purpose:
+- Initializes bot agent
+- Loads configuration
+- Sets up components
+- Configures connections
+- Prepares agent for operation
+
+Initialization Steps:
+- Configuration loading
+- Profile merging
+- Component initialization
+- Connection setup
+- Plugin loading
+- Event handler registration
+
+Configuration:
+- Loads settings from files
+- Merges profile with defaults
+- Validates configuration
+- Applies overrides
+- Sets up API keys
+
+Agent Setup:
+- Creates agent instance
+- Initializes subsystems
+- Connects to server
+- Starts event loops
+- Enables features
+
+Related Files:
+- src/process/agent_process.js
+- src/agent/agent.js
+- src/agent/settings.js
+- main.js
+- settings.js

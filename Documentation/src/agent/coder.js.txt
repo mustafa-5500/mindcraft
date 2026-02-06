@@ -1,0 +1,40 @@
+CODER.JS
+========
+
+Description:
+Handles dynamic code generation and execution for bot actions. Enables the bot to generate and run JavaScript code for complex tasks.
+
+Purpose:
+- Generates JavaScript code from natural language
+- Executes dynamically generated code
+- Validates code safety and correctness
+- Manages code execution environment
+- Handles code errors and debugging
+- Enables complex programmatic tasks
+
+Code Generation Features:
+- Natural language to code translation
+- Code template usage
+- Safety validation
+- Syntax checking
+- Execution sandboxing
+- Error handling and recovery
+
+Use Cases:
+- Complex multi-step tasks
+- Custom behavior implementation
+- Algorithmic problem solving
+- Dynamic action sequences
+- Advanced automation
+
+Safety Measures:
+- Code validation before execution
+- Resource limits
+- Timeout protection
+- Restricted API access
+
+Related Files:
+- src/agent/agent.js
+- src/agent/action_manager.js
+- src/models/prompter.js
+- bots/execTemplate.js

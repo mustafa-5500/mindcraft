@@ -1,0 +1,39 @@
+QWEN.JS
+=======
+
+Description:
+Qwen (Tongyi Qianwen) integration. Implements API client for Alibaba Cloud's Qwen models.
+
+Purpose:
+- Connects to Qwen/Alibaba Cloud API
+- Implements Qwen protocol
+- Handles authentication
+- Manages Qwen features
+- Supports multilingual capabilities
+
+Qwen Features:
+- Strong multilingual support (especially Chinese)
+- Various model sizes
+- Code generation
+- Long context support
+- Cost-effective pricing
+
+Configuration:
+- Qwen/Alibaba API key
+- Model selection
+- Generation parameters
+- Language settings
+- Context configuration
+
+Supported Models:
+- Qwen-Turbo
+- Qwen-Plus
+- Qwen-Max
+- QwenCoder variants
+- Future Qwen versions
+
+Related Files:
+- profiles/qwen.json
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

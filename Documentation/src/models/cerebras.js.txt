@@ -1,0 +1,35 @@
+CEREBRAS.JS
+===========
+
+Description:
+Cerebras AI integration. Implements API client for Cerebras inference service.
+
+Purpose:
+- Connects to Cerebras AI
+- Implements Cerebras API protocol
+- Handles authentication
+- Optimizes for Cerebras features
+- Manages high-speed inference
+
+Cerebras Features:
+- Ultra-fast inference
+- Large model support
+- Optimized hardware acceleration
+- Cost-effective pricing
+- High throughput
+
+Configuration:
+- API endpoint
+- API key
+- Model selection
+- Generation parameters
+
+Supported Models:
+- Cerebras-hosted models
+- Llama variants
+- Other open models
+
+Related Files:
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

@@ -1,0 +1,45 @@
+CONTROLLER.JS (npc/)
+====================
+
+Description:
+Main controller for NPC (Non-Player Character) agents. Manages goal-based behavior for simplified, task-focused bots.
+
+Purpose:
+- Controls NPC agent behavior
+- Manages goal queue
+- Coordinates task execution
+- Handles NPC state machine
+- Simplifies bot control for specific tasks
+
+NPC Features:
+- Goal-based architecture
+- Simplified decision-making
+- Task-focused behavior
+- State management
+- Event handling
+
+Goal Types:
+- Item collection goals
+- Building goals
+- Movement goals
+- Interaction goals
+
+Controller Responsibilities:
+- Goal selection and prioritization
+- State transitions
+- Error recovery
+- Resource management
+- Progress monitoring
+
+Use Cases:
+- Task experiments
+- Simplified agents
+- Multi-agent scenarios
+- Automated testing
+- Scripted behaviors
+
+Related Files:
+- src/agent/npc/build_goal.js
+- src/agent/npc/item_goal.js
+- src/agent/npc/data.js
+- src/agent/npc/utils.js

@@ -1,0 +1,33 @@
+INDEX.JS (library/)
+===================
+
+Description:
+Main entry point for the agent library system. Exports skills, utilities, and helper functions used throughout the agent code.
+
+Purpose:
+- Aggregates library modules
+- Exports unified library interface
+- Manages skill registration
+- Coordinates library components
+- Provides helper utilities
+
+Library Components:
+- Skills (from skills.js)
+- Skill library (from skill_library.js)
+- World utilities (from world.js)
+- State functions (from full_state.js)
+- Lockdown utilities (from lockdown.js)
+
+Exports:
+- Skill functions
+- World interaction utilities
+- State query functions
+- Helper utilities
+- Constants and configurations
+
+Related Files:
+- src/agent/library/skills.js
+- src/agent/library/skill_library.js
+- src/agent/library/world.js
+- src/agent/library/full_state.js
+- src/agent/agent.js

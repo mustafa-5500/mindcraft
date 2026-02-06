@@ -1,0 +1,34 @@
+ACTION_MANAGER.JS
+=================
+
+Description:
+Manages and coordinates bot actions and commands. Handles action queue, execution, validation, and state management for all bot activities.
+
+Purpose:
+- Manages action queue and execution
+- Validates action feasibility
+- Coordinates action sequencing
+- Handles action interruptions and cancellations
+- Tracks action state and progress
+- Manages action cooldowns and timing
+
+Key Responsibilities:
+- Action registration and dispatch
+- Execution state management
+- Error handling and recovery
+- Action prioritization
+- Conflict resolution
+- Performance monitoring
+
+Action Types:
+- Movement and navigation
+- Block interactions (place, break)
+- Inventory management
+- Crafting and cooking
+- Combat actions
+- Communication
+
+Related Files:
+- src/agent/agent.js
+- src/agent/library/ (action implementations)
+- src/agent/commands/

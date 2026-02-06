@@ -1,0 +1,46 @@
+OPENROUTER.JS
+=============
+
+Description:
+OpenRouter integration. Implements API client for OpenRouter's unified API that provides access to multiple AI providers.
+
+Purpose:
+- Connects to OpenRouter API
+- Unified access to multiple providers
+- Manages model routing
+- Handles authentication
+- Provides fallback options
+
+OpenRouter Features:
+- Access to 100+ models
+- Multiple providers in one API
+- Automatic fallbacks
+- Cost comparison
+- Unified billing
+- Provider diversity
+
+Configuration:
+- OpenRouter API key
+- Model selection
+- Provider preferences
+- Rate limiting
+- Cost limits
+
+Supported Models:
+- OpenAI models (GPT-3.5, GPT-4)
+- Anthropic (Claude)
+- Google (Gemini)
+- Meta (Llama)
+- Many open-source models
+- Multiple providers
+
+Benefits:
+- Single API for multiple providers
+- Easy switching between models
+- Cost optimization
+- Reliability through fallbacks
+
+Related Files:
+- keys.example.json
+- src/models/prompter.js
+- src/models/_model_map.js

@@ -1,0 +1,22 @@
+LICENSE
+=======
+
+Description:
+Software license file that defines the terms under which the Mindcraft software can be used, modified, and distributed.
+
+Purpose:
+- Specifies legal terms of use
+- Defines rights and restrictions
+- Protects intellectual property
+- Establishes liability limitations
+- Sets distribution requirements
+
+Typical Contents:
+- Copyright notice
+- Grant of rights
+- Conditions for use and modification
+- Disclaimer of warranties
+- Limitation of liability
+
+Note:
+Review this file to understand your rights and obligations when using or contributing to Mindcraft.

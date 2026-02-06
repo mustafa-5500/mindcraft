@@ -1,0 +1,23 @@
+ESLINT.CONFIG.JS
+================
+
+Description:
+ESLint configuration file that defines code quality and style rules for the JavaScript codebase. Ensures consistent coding standards and catches potential errors.
+
+Purpose:
+- Defines linting rules for JavaScript code
+- Configures code style standards
+- Sets up parser options and environments
+- Specifies plugins and extends base configurations
+- Enforces best practices and code quality
+
+Configuration Areas:
+- Parser options (ECMAScript version, module type)
+- Environment settings (Node.js, browser)
+- Rule definitions and severity levels
+- Ignored files and directories
+- Plugin configurations
+
+Related Files:
+- package.json (devDependencies)
+- bots/lintTemplate.js

@@ -1,0 +1,41 @@
+CONSTRUCTION_TASKS FOLDER
+=========================
+
+Description:
+Contains construction-related task definitions, blueprints, utilities, and analysis tools for building evaluation.
+
+Contents Overview:
+- Task definitions (JSON files)
+- Blueprint files and visualizers
+- Analysis scripts
+- Multi-agent construction tasks
+- Human-AI collaboration tasks
+- Custom construction scenarios
+
+Key Files:
+- README_ConstructionTasks.md: Documentation for construction tasks
+- get_blueprint.js: Retrieves and processes blueprints
+- generate_multiagent_construction_tasks.js: Generates multi-agent building tasks
+- analyze_multiagent_construction_tasks.js: Analyzes team building performance
+- blueprint_visualizer.py: Visualizes construction blueprints
+- filter_training_tasks.py: Filters tasks for training sets
+- filter_easy_tasks.py: Selects simple construction tasks
+- church_blueprint.pdf: Example blueprint document
+
+Subdirectories:
+- custom/: Custom construction tasks (pyramid, church, flower structures)
+- human_ai/: Human-AI collaboration construction tasks (1 agent + 1 human, 2 agents + 1 human)
+
+Task Types:
+- Single-agent building
+- Multi-agent construction
+- Human-AI collaboration
+- Custom structures
+- Training tasks
+- Test tasks
+
+Related Files:
+- src/agent/tasks/construction_tasks.js
+- profiles/tasks/construction_profile.json
+- src/agent/npc/construction/
+- tasks/analyze_construction_tasks.py

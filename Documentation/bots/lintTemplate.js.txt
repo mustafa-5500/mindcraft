@@ -1,0 +1,27 @@
+LINTTEMPLATE.JS
+===============
+
+Description:
+Template file for linting bot code and ensuring code quality. Provides structure for implementing code quality checks and validation.
+
+Purpose:
+- Template for code linting operations
+- Demonstrates ESLint integration patterns
+- Shows code quality validation
+- Provides error reporting structure
+- Guides implementation of custom lint rules
+
+Template Features:
+- ESLint configuration patterns
+- Code validation functions
+- Error reporting and formatting
+- File processing structure
+- Batch linting capabilities
+
+Usage:
+Use this template when implementing custom linting or code validation features for bot scripts.
+
+Related Files:
+- bots/execTemplate.js
+- eslint.config.js
+- package.json (eslint dependencies)

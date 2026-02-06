@@ -1,0 +1,38 @@
+MULTI_DATA_COLLECTION_SCRIPT.PY
+================================
+
+Description:
+Python script for collecting data from multiple experiment runs. Aggregates results from batch experiments.
+
+Purpose:
+- Collects multi-run data
+- Aggregates experiment results
+- Manages batch execution
+- Organizes data collection
+- Generates datasets
+
+Collection Features:
+- Multi-run execution
+- Data aggregation
+- Result organization
+- Statistical processing
+- Dataset generation
+
+Data Management:
+- Run multiple experiments
+- Collect all results
+- Organize by parameters
+- Generate summary statistics
+- Export datasets
+
+Use Cases:
+- Research data collection
+- Performance benchmarking
+- Statistical analysis
+- Model comparison
+- Dataset creation
+
+Related Files:
+- tasks/evaluation_script.py
+- tasks/experiment_script.sh
+- tasks/analyse_results.py

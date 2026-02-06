@@ -1,0 +1,38 @@
+ANALYZE_CONSTRUCTION_TASKS.PY
+==============================
+
+Description:
+Python script for analyzing construction task performance. Evaluates building task results and construction accuracy.
+
+Purpose:
+- Analyzes construction task results
+- Evaluates building accuracy
+- Measures construction efficiency
+- Compares building methods
+- Generates construction reports
+
+Analysis Metrics:
+- Build accuracy (correct blocks)
+- Completion time
+- Material efficiency
+- Error patterns
+- Success rate
+
+Construction Evaluation:
+- Block placement accuracy
+- Pattern matching
+- Structure completeness
+- Blueprint following
+- Multi-agent coordination
+
+Output:
+- Construction performance reports
+- Accuracy metrics
+- Efficiency analysis
+- Error categorization
+
+Related Files:
+- tasks/new_analyze_construction_tasks.py
+- tasks/construction_tasks/
+- src/agent/tasks/construction_tasks.js
+- profiles/tasks/construction_profile.json

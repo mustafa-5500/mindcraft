@@ -1,0 +1,33 @@
+SURVIVAL.JSON
+=============
+
+Description:
+Survival mode profile configuration. Optimizes bot behavior for survival mode gameplay with resource management and self-preservation.
+
+Purpose:
+- Configures behavior for survival mode
+- Emphasizes resource management
+- Prioritizes self-preservation
+- Manages hunger and health
+- Balances exploration with safety
+
+Survival Mode Features:
+- Resource gathering and management
+- Health and hunger awareness
+- Danger avoidance
+- Crafting and tool management
+- Shelter building
+- Day/night cycle awareness
+
+Use Cases:
+- Survival gameplay
+- Resource management scenarios
+- Challenging environments
+- Realistic bot behavior
+- Long-term world development
+
+Related Files:
+- profiles/defaults/_default.json
+- profiles/defaults/creative.json
+- profiles/tasks/crafting_profile.json
+- profiles/tasks/cooking_profile.json

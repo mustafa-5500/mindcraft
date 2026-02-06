@@ -1,0 +1,46 @@
+COOKING_TASKS FOLDER
+====================
+
+Description:
+Contains cooking and food preparation task definitions for evaluating bot cooking capabilities and multi-agent collaboration.
+
+Contents Overview:
+- Cooking task definitions (JSON files)
+- Collaboration-required tasks
+- Multi-agent cooking scenarios
+- Hell's Kitchen style challenges
+- Task generation scripts
+
+Key Files:
+- make_collaboration_required_cooking_task.py: Generates tasks requiring team collaboration
+- hells_kitchen_tasks.py: Creates challenging cooking tasks
+
+Subdirectories:
+- require_collab_test_2_items/: Tasks requiring 2+ agents to collaborate
+  - Various agent configurations (1, 2, 3 agents)
+  - Different collaboration patterns
+  - Blocked action scenarios
+  - Recipe blocking experiments
+  - Hell's Kitchen variations
+  - Long timeout versions
+
+Task Variants:
+- Single-agent cooking
+- 2-agent collaboration (various configurations)
+- 3-agent coordination
+- Blocked recipe scenarios
+- Hell's Kitchen challenges
+- Partial completion tasks
+- Full collaboration requirements
+
+Collaboration Patterns:
+- All possible actions distributed
+- Blocked actions with remaining options
+- Recipe blocking
+- Action distribution strategies
+- Time pressure scenarios
+
+Related Files:
+- src/agent/tasks/cooking_tasks.js
+- profiles/tasks/cooking_profile.json
+- tasks/analyze_cooking_tasks.py

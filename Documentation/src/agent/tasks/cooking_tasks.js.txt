@@ -1,0 +1,39 @@
+COOKING_TASKS.JS (tasks/)
+=========================
+
+Description:
+Implements cooking-specific task definitions and handlers. Manages food preparation tasks for evaluation and testing.
+
+Purpose:
+- Defines cooking tasks
+- Implements food preparation logic
+- Manages cooking execution
+- Tracks cooking progress
+- Evaluates cooking performance
+
+Task Types:
+- Cook specific foods
+- Use furnaces and smokers
+- Ingredient gathering
+- Recipe execution
+- Food production chains
+
+Task Features:
+- Recipe definitions
+- Success conditions
+- Cooking sequences
+- Performance tracking
+- Error detection
+
+Evaluation Metrics:
+- Cooking time
+- Recipe accuracy
+- Resource efficiency
+- Success rate
+- Food quality
+
+Related Files:
+- src/agent/tasks/tasks.js
+- tasks/cooking_tasks/
+- profiles/tasks/cooking_profile.json
+- tasks/analyze_cooking_tasks.py

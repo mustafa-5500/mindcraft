@@ -1,0 +1,38 @@
+KEYS.JS (utils/)
+================
+
+Description:
+Manages API keys and credentials. Loads, validates, and provides access to API keys from configuration files.
+
+Purpose:
+- Loads API keys
+- Manages credentials
+- Provides key access
+- Validates configurations
+- Handles secrets securely
+
+Key Management:
+- Loads keys from keys.json
+- Validates key presence
+- Provides getter functions
+- Handles missing keys
+- Security best practices
+
+Supported Keys:
+- OpenAI API key
+- Anthropic API key
+- Google API key
+- Azure credentials
+- Various AI provider keys
+- Custom service keys
+
+Security:
+- Never commits actual keys
+- Uses environment variables option
+- Validates key format
+- Secure error messages
+
+Related Files:
+- keys.example.json
+- src/models/*.js (using keys)
+- settings.js

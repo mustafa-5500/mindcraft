@@ -1,0 +1,34 @@
+ITEM_GOAL.JS (npc/)
+===================
+
+Description:
+Implements item collection and crafting goals for NPC agents. Defines goals related to obtaining and managing items.
+
+Purpose:
+- Defines item-related goals
+- Manages collection objectives
+- Handles crafting goals
+- Coordinates item acquisition
+- Tracks item progress
+
+Item Goals:
+- Collect specific items
+- Craft items
+- Gather resources
+- Obtain tools
+- Acquire food
+- Mining objectives
+
+Goal Features:
+- Item specifications
+- Quantity targets
+- Collection strategies
+- Crafting dependencies
+- Progress tracking
+- Completion conditions
+
+Related Files:
+- src/agent/npc/controller.js
+- src/agent/npc/build_goal.js
+- src/agent/npc/data.js
+- profiles/tasks/crafting_profile.json

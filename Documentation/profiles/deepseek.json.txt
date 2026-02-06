@@ -1,0 +1,30 @@
+DEEPSEEK.JSON
+=============
+
+Description:
+Profile configuration for DeepSeek AI models. Configures bot to use DeepSeek's language models.
+
+Purpose:
+- Configures DeepSeek model integration
+- Sets DeepSeek-specific parameters
+- Defines API connection settings
+- Optimizes for DeepSeek capabilities
+- Manages DeepSeek authentication
+
+Profile Settings:
+- DeepSeek model selection
+- API endpoint configuration
+- Generation parameters
+- Context and memory settings
+- Rate limiting
+
+Use Cases:
+- DeepSeek model users
+- Alternative model provider
+- Specific DeepSeek features
+- Cost optimization
+- Performance requirements
+
+Related Files:
+- src/models/deepseek.js
+- keys.example.json (DeepSeek API key)

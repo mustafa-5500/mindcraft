@@ -1,0 +1,39 @@
+CONSTRUCTION_TASKS.JS (tasks/)
+==============================
+
+Description:
+Implements construction-specific task definitions and handlers. Manages building tasks for evaluation and testing.
+
+Purpose:
+- Defines construction tasks
+- Implements building task logic
+- Manages task execution
+- Tracks construction progress
+- Evaluates building performance
+
+Task Types:
+- Build specific structures
+- Pattern construction
+- Multi-step building
+- Material gathering for building
+- Blueprint following
+
+Task Features:
+- Task definitions
+- Success criteria
+- Progress tracking
+- Performance metrics
+- Error handling
+
+Evaluation Metrics:
+- Completion time
+- Accuracy of construction
+- Material efficiency
+- Error rate
+- Task success/failure
+
+Related Files:
+- src/agent/tasks/tasks.js
+- tasks/construction_tasks/
+- profiles/tasks/construction_profile.json
+- tasks/analyze_construction_tasks.py

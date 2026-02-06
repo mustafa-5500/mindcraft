@@ -1,0 +1,36 @@
+HUMAN_EVALUATION.JS
+===================
+
+Description:
+JavaScript implementation for human evaluation interface. Provides tools for humans to evaluate bot performance.
+
+Purpose:
+- Human evaluation interface
+- Performance rating system
+- Subjective assessment
+- Feedback collection
+- Evaluation metrics
+
+Evaluation Features:
+- Rating interfaces
+- Observation tools
+- Feedback forms
+- Comparison tools
+- Result recording
+
+Evaluation Criteria:
+- Task performance
+- Behavior quality
+- Communication effectiveness
+- Collaboration ability
+- Overall assessment
+
+Output:
+- Evaluation scores
+- Human feedback
+- Qualitative assessments
+- Comparative ratings
+
+Related Files:
+- tasks/human_ai_tasks.py
+- tasks/running_human_ai.md

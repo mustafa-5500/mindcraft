@@ -1,0 +1,40 @@
+HISTORY.JS
+==========
+
+Description:
+Manages conversation and event history. Maintains a record of messages, actions, and events for context and memory.
+
+Purpose:
+- Stores conversation history
+- Manages event logs
+- Provides context for AI responses
+- Handles history pruning and limits
+- Enables history queries
+- Supports replay and analysis
+
+History Components:
+- Chat message history
+- Action history
+- Event logs
+- Context snapshots
+- Timestamp management
+- History size limits
+
+History Management:
+- Adding new entries
+- Pruning old entries
+- Context window optimization
+- Query and retrieval
+- History serialization
+
+Use Cases:
+- Providing context to AI models
+- Debugging bot behavior
+- Analyzing conversations
+- Memory recall
+- Learning from past interactions
+
+Related Files:
+- src/agent/conversation.js
+- src/agent/memory_bank.js
+- src/agent/agent.js

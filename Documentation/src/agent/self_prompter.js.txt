@@ -1,0 +1,41 @@
+SELF_PROMPTER.JS
+================
+
+Description:
+Implements autonomous self-prompting for the bot. Enables the bot to generate its own goals and prompts without player input.
+
+Purpose:
+- Generates autonomous goals
+- Creates self-prompts for AI model
+- Implements proactive behavior
+- Manages goal queue
+- Balances autonomous and reactive behavior
+
+Self-Prompting Features:
+- Goal generation based on context
+- Environmental awareness
+- Task prioritization
+- Curiosity-driven exploration
+- Idle behavior prevention
+- Dynamic goal creation
+
+Goal Types:
+- Exploration goals
+- Resource gathering
+- Building projects
+- Social interaction
+- Skill improvement
+- Experimentation
+
+Configuration:
+- Prompt frequency
+- Goal diversity
+- Creativity level
+- Context awareness
+- Priority weighting
+
+Related Files:
+- src/agent/agent.js
+- src/agent/modes.js
+- src/agent/conversation.js
+- src/models/prompter.js
